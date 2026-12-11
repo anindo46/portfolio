@@ -1,457 +1,688 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="color-scheme" content="light"><meta name="theme-color" content="#f6fafb">
-<title>Anindo Paul Sourav — Geospatial Researcher</title>
-<meta name="description" content="Graduate Research Assistant, University of Barishal. Shoreline change, remote sensing, GIS and machine learning in coastal Bangladesh.">
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anindo Paul Sourav — Graduate Research Assistant · Geospatial Researcher</title>
+<meta name="description" content="Graduate Research Assistant at the Geochemical Research Laboratory, University of Barishal. Coastal geomorphology, remote sensing, GIS and machine learning.">
+<meta name="theme-color" content="#f8f6f1">
+<link rel="icon" href="https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,500;1,8..60,600&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>
-:root{--bg:#f6fafb;--ink:#0b2533;--mut:#58717d;--card:#fff;--line:#d6e4e9;--sea:#0a7c99;--sea2:#065c73;--teal:#1fb0bf;--amber:#d98a2b;--sand:#ece6c8;--tint:#eaf3f6;--water:#dbeff4;--grid:rgba(10,124,153,.07)}
+:root{--paper:#f8f6f1;--sand:#efebe2;--card:#fffdf9;--ink:#0c1f2c;--ink2:#3b4f5b;--mute:#6f8290;--line:#ded8ca;--ocean:#0f6f86;--ocean2:#0a5568;--deep:#0a2a3b;--lagoon:#35a7ad;--gold:#b6893c;--gold2:#d6ae66;--gold-l:#f4e9d2;--slate:#5b7c8d;--sh:0 1px 2px rgba(10,42,59,.05),0 12px 32px rgba(10,42,59,.08);--sh2:0 2px 6px rgba(10,42,59,.07),0 28px 60px rgba(10,42,59,.15)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px;color-scheme:light}
-body{font:16px/1.65 'Hanken Grotesk',system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden;padding-top:env(safe-area-inset-top,0px);
-background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:36px 36px}
-h1,h2,h3{font-family:'Newsreader',Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:-.015em}
-a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
-:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
-.w{max-width:1160px;margin:0 auto;padding:0 22px;position:relative}
-section{padding:96px 0;position:relative}
-.alt{background:linear-gradient(var(--tint),var(--tint));border-block:1px solid var(--line)}
-h2{font-size:clamp(2rem,3.8vw,2.9rem);margin-bottom:12px;max-width:20em}
-.lede{color:var(--mut);max-width:62ch;margin-bottom:40px}
-.cap{font-size:.78rem;color:var(--mut);margin-top:12px;font-style:italic;font-family:'Newsreader',serif;font-size:.92rem}
-.btn{display:inline-flex;gap:8px;align-items:center;padding:12px 22px;border-radius:50px;border:1.5px solid var(--line);background:var(--card);text-decoration:none;font-weight:600;font-size:.9rem;transition:transform .25s,box-shadow .25s,background .25s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(10,60,80,.12)}
-.btn.p{background:var(--sea);border-color:var(--sea);color:#fff}.btn.p:hover{background:var(--sea2)}
-.btn.a{background:var(--amber);border-color:var(--amber);color:#2a1703}
-.row{display:flex;flex-wrap:wrap;gap:10px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 1px 2px rgba(10,60,80,.05),0 18px 44px rgba(10,60,80,.09)}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:'Figtree',sans-serif;color:var(--ink);font-size:16px;line-height:1.65;overflow-x:hidden;background:var(--paper) linear-gradient(rgba(15,111,134,.04) 1px,transparent 1px) 0 0/34px 34px,linear-gradient(90deg,rgba(15,111,134,.04) 1px,transparent 1px) 0 0/34px 34px}
+h1,h2,h3,h4{font-family:'Source Serif 4',serif;line-height:1.15;letter-spacing:-.01em;font-weight:600}
+h2 em{font-style:italic;color:var(--gold)}
+a{color:inherit}button{font-family:inherit}
+::selection{background:var(--lagoon);color:#fff}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px;position:relative}
+section{padding:92px 0;position:relative}
+.fo{background:var(--sand);border-block:1px solid var(--line)}
+.sh{margin-bottom:40px;max-width:720px}
+.kick{display:inline-flex;align-items:center;gap:10px;font:500 .76rem 'JetBrains Mono',monospace;color:var(--ocean);margin-bottom:12px}
+.kick::before{content:'';width:30px;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .8s .2s cubic-bezier(.2,.7,.2,1)}
+.rv.in .kick::before{transform:scaleX(1)}
+.sh h2{font-size:clamp(1.9rem,3.4vw,2.7rem);margin-bottom:10px}.sh p{color:var(--ink2)}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh)}
+.plate::before{content:'';position:absolute;inset:9px;pointer-events:none;opacity:.6;background:linear-gradient(var(--gold),var(--gold)) 0 0/16px 1.5px,linear-gradient(var(--gold),var(--gold)) 0 0/1.5px 16px,linear-gradient(var(--gold),var(--gold)) 100% 0/16px 1.5px,linear-gradient(var(--gold),var(--gold)) 100% 0/1.5px 16px,linear-gradient(var(--gold),var(--gold)) 0 100%/16px 1.5px,linear-gradient(var(--gold),var(--gold)) 0 100%/1.5px 16px,linear-gradient(var(--gold),var(--gold)) 100% 100%/16px 1.5px,linear-gradient(var(--gold),var(--gold)) 100% 100%/1.5px 16px;background-repeat:no-repeat}
+.tilt{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .3s,border-color .3s}
+.tilt:hover{box-shadow:var(--sh2);border-color:#c9b98f}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:11px 20px;border-radius:50px;font:600 .88rem 'Figtree';text-decoration:none;border:1.5px solid var(--line);background:var(--card);cursor:pointer;color:var(--ink);transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sh)}
+.btn.p{background:var(--ocean);border-color:var(--ocean);color:#fff}.btn.p:hover{background:var(--ocean2)}
+.btn.g{background:linear-gradient(135deg,var(--gold),var(--gold2));border:0;color:#2b1d05}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+
 /* nav */
-nav{position:sticky;top:0;z-index:50;background:rgba(246,250,251,.88);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
-nav .w{display:flex;align-items:center;gap:14px;height:62px}
-.br{font:700 1.12rem 'Newsreader',serif;text-decoration:none;white-space:nowrap}
-.lk{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
-.lk a{padding:7px 13px;border-radius:50px;text-decoration:none;font-size:.85rem;font-weight:600;color:var(--mut);white-space:nowrap;transition:background .2s,color .2s}
-.lk a:hover,.lk a.on{background:var(--tint);color:var(--sea2)}
-#pg{position:absolute;left:0;bottom:-1px;height:3px;width:100%;background:linear-gradient(90deg,var(--teal),var(--amber));transform:scaleX(0);transform-origin:left}
+nav{position:sticky;top:0;z-index:60;background:rgba(248,246,241,.95);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{font:700 .98rem 'Source Serif 4',serif;text-decoration:none;white-space:nowrap;line-height:1.2}
+.brand small{display:block;font:600 .62rem 'JetBrains Mono',monospace;color:var(--gold)}
+.links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links a{padding:8px 13px;border-radius:50px;text-decoration:none;font-size:.85rem;font-weight:600;color:var(--ink2);white-space:nowrap;transition:background .2s,color .2s}
+.links a:hover,.links a.on{background:var(--gold-l);color:#6d4d12}.links a.cta{background:var(--deep);color:#fff}
+.prog{position:absolute;left:0;bottom:-1px;height:3px;width:100%;background:linear-gradient(90deg,var(--lagoon),var(--gold));transform:scaleX(0);transform-origin:left}
+
 /* hero */
-.hero{padding:70px 0 130px;position:relative;overflow:hidden;background:radial-gradient(700px 420px at 90% 0,rgba(217,138,43,.14),transparent 70%),radial-gradient(700px 480px at 0 100%,rgba(31,176,191,.16),transparent 70%)}
-.hero .w{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
-.hero h1{font-size:clamp(2.6rem,5.8vw,4.6rem);margin:16px 0 12px;color:var(--ink)}
-.hero h1 span{display:inline-block;opacity:0;transform:translateY(30px);animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
-.role{font:italic 500 1.35rem 'Newsreader',serif;color:var(--sea);margin-bottom:16px}
-.hero p.l{color:var(--mut);max-width:56ch;margin-bottom:24px}
-.live{display:inline-flex;gap:9px;align-items:center;font-size:.82rem;font-weight:600;color:var(--sea2);background:var(--card);border:1px solid var(--line);padding:7px 15px;border-radius:50px}
-.live i{width:8px;height:8px;border-radius:50%;background:#2cc38f;animation:pl 2s infinite}
-@keyframes pl{0%{box-shadow:0 0 0 0 rgba(44,195,143,.55)}100%{box-shadow:0 0 0 10px transparent}}
-.tag{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:24px}.tag span{padding:5px 13px;border-radius:50px;background:var(--card);border:1px solid var(--line);font-size:.78rem;font-weight:600;color:var(--sea2)}
-.up{opacity:0;transform:translateY(18px);animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
+.hero{position:relative;overflow:hidden;padding:64px 0 92px;background:radial-gradient(900px 480px at 92% 0%,rgba(214,174,102,.2),transparent 70%),radial-gradient(800px 520px at 0% 100%,rgba(53,167,173,.13),transparent 70%)}
+.hero::after{content:'';position:absolute;left:0;right:0;bottom:0;height:14px;pointer-events:none;background:repeating-linear-gradient(90deg,rgba(15,111,134,.35) 0 1px,transparent 1px 12px) bottom/auto 7px repeat-x,repeating-linear-gradient(90deg,rgba(15,111,134,.5) 0 1px,transparent 1px 60px) bottom/auto 14px repeat-x}
+.spot{position:absolute;left:0;top:0;width:560px;height:560px;margin:-280px 0 0 -280px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(214,174,102,.2),transparent 65%);will-change:transform;opacity:0;transition:opacity .4s}
+.hero.hov .spot{opacity:1}
+.hero .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:56px;align-items:center}
+.pill{display:inline-block;padding:6px 14px;background:var(--card);border:1px solid var(--line);border-radius:50px;font:500 .72rem 'JetBrains Mono',monospace;color:var(--ocean2);margin-bottom:18px}
+h1{font-size:clamp(1.9rem,3.5vw,2.75rem);font-weight:700;color:var(--deep);margin-bottom:8px}
+h1 .ch{display:inline-block;opacity:0;transform:translateY(22px);animation:up .7s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes up{to{opacity:1;transform:none}}
-.ph{justify-self:center;position:relative;width:min(290px,70vw)}
-.ph img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px 22px 130px 22px;position:relative;z-index:1;box-shadow:0 24px 56px rgba(10,60,80,.22);background:var(--water)}
-.ph::before{content:'';position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--amber);border-radius:22px 22px 130px 22px;opacity:.65}
-.ph::after{content:'';position:absolute;inset:-14px 14px 14px -14px;border:2px dashed var(--teal);border-radius:22px 22px 130px 22px;opacity:.6;animation:spin 14s linear infinite alternate}
-@keyframes spin{to{transform:translate(8px,8px)}}
-.chip{position:absolute;z-index:2;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:9px 14px;box-shadow:0 14px 30px rgba(10,60,80,.16);font-size:.75rem;color:var(--mut);animation:bob 6s ease-in-out infinite}
-.chip b{display:block;font:700 .95rem 'Newsreader',serif;color:var(--ink)}.c1{left:-30px;bottom:34px;border-left:4px solid var(--amber)}.c2{right:-22px;top:28px;animation-delay:-3s}
-@keyframes bob{50%{transform:translateY(-8px)}}
-.waves{position:absolute;left:0;right:0;bottom:0;height:90px;overflow:hidden;pointer-events:none}
-.waves svg{position:absolute;bottom:0;left:0;width:200%;height:100%;animation:wv 18s linear infinite}
-.waves svg:nth-child(2){animation-duration:28s;animation-direction:reverse;opacity:.7;bottom:-6px}
-@keyframes wv{to{transform:translateX(-50%)}}
-.stats{margin-top:-64px;position:relative;z-index:3}
-.stats .w>div{display:grid;grid-template-columns:repeat(4,1fr)}
-.st{padding:24px 26px;border-right:1px solid var(--line)}.st:last-child{border:0}
-.st b{display:block;font:600 2.5rem 'Newsreader',serif;color:var(--sea);line-height:1}.st span{font-size:.82rem;color:var(--mut)}
-.tick{overflow:hidden;margin-top:36px;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
-.tick div{display:flex;gap:38px;width:max-content;animation:mq 40s linear infinite;font:italic 500 1.2rem 'Newsreader',serif;color:var(--mut)}
-.tick i{color:var(--amber);font-style:normal}
-@keyframes mq{to{transform:translateX(-50%)}}
+.fade{opacity:0;animation:up .8s ease forwards}
+.role{font:600 clamp(1rem,1.7vw,1.2rem) 'Source Serif 4',serif;color:var(--ocean);font-style:italic}
+.gra{display:flex;align-items:center;gap:11px;margin:12px 0 16px;color:var(--ink2);font-size:.95rem}
+.gra>i{width:34px;height:34px;border-radius:10px;background:var(--gold-l);color:var(--gold);display:grid;place-items:center;flex:none}
+.gra b{font:700 1rem 'Source Serif 4',serif;color:var(--deep)}.gra a{color:var(--ocean2);font-weight:700;text-decoration-color:var(--gold);text-underline-offset:4px}
+.lead{color:var(--ink2);max-width:62ch;margin-bottom:22px;font-size:.95rem}
+.ids{display:flex;gap:8px;margin-top:18px}.ids a{width:40px;height:40px;border-radius:11px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;color:var(--ink2);text-decoration:none;transition:.25s}
+.ids a:hover{background:var(--ocean);color:#fff;transform:translateY(-3px)}
+.pt{position:relative;justify-self:center;width:min(236px,60vw)}
+.pt img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px 22px 90px 22px;box-shadow:var(--sh2);display:block;position:relative;z-index:1}
+.pt::before{content:'';position:absolute;inset:12px -12px -12px 12px;border:2px solid var(--gold);border-radius:22px 22px 90px 22px;opacity:.55}
+
+/* stats */
+.stats .wrap>div{display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh2);margin-top:-40px;position:relative;z-index:3}
+.st{padding:20px 26px;border-right:1px solid var(--line)}.st:last-child{border:0}
+.st b{display:block;font:700 2.2rem 'Source Serif 4',serif;color:var(--ocean);line-height:1}.st span{font-size:.84rem;color:var(--mute)}
+
 /* about */
-.ab{display:grid;grid-template-columns:1.3fr 1fr;gap:46px;align-items:start}
-.ab p{color:var(--mut);margin-bottom:14px;max-width:64ch}.ab strong{color:var(--ink)}
+.ag{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start}
+.ab p{color:var(--ink2);margin-bottom:16px;max-width:66ch}
+.ab p a{color:var(--ocean2);font-weight:700;text-decoration-color:var(--gold);text-underline-offset:4px}
 .facts{display:grid;gap:12px}
-.fact{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:16px;transition:transform .3s,box-shadow .3s}.fact:hover{transform:translateY(-3px)}
-.fact b{width:44px;height:44px;border-radius:12px;background:var(--tint);display:grid;place-items:center;color:var(--sea);font:700 1.1rem 'Newsreader',serif;flex:none}
-.fact small{display:block;color:var(--mut);font-size:.76rem}.fact strong{font:600 1.05rem 'Newsreader',serif;line-height:1.25}
-/* figure */
-.fig{display:grid;grid-template-columns:1.25fr 1fr;overflow:hidden}
-.map{position:relative;background:var(--water);border-right:1px solid var(--line)}
-.map{min-height:340px}.map svg{position:absolute;inset:0;display:block;width:100%;height:100%}
-.hud{position:absolute;left:18px;top:14px;font:600 .72rem 'Hanken Grotesk';letter-spacing:.06em;color:var(--sea2);text-shadow:0 0 8px #fff}
-.hud b{display:block;font:700 3.4rem 'Newsreader',serif;color:var(--ink);line-height:1;letter-spacing:-.02em}
-.hud em{font:italic 600 1.05rem 'Newsreader',serif;color:var(--amber)}
-.side{padding:28px;display:flex;flex-direction:column;gap:15px}
-.side h3{font-size:1.32rem;line-height:1.25}.au{font-size:.8rem;color:var(--mut)}.au b{color:var(--ink)}
-.ctl{display:flex;gap:12px;align-items:center}
-.pl{width:44px;height:44px;border-radius:50%;border:0;background:var(--sea);color:#fff;font-size:.95rem;flex:none;box-shadow:0 8px 18px rgba(10,124,153,.35)}
-input[type=range]{flex:1;accent-color:var(--amber);height:28px}
-.yc{display:flex;gap:6px}.yc button{flex:1;padding:7px 0;border-radius:9px;background:var(--tint);border:1px solid var(--line);font-size:.8rem;font-weight:600;transition:.2s}.yc button.on{background:var(--sea);color:#fff;border-color:var(--sea)}
-.bars{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;align-items:end;height:112px;padding-top:6px;border-bottom:2px solid var(--line)}
-.bars div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center;font-size:.7rem;color:var(--mut)}
-.bars i{display:block;border-radius:6px 6px 0 0;background:linear-gradient(var(--amber),#f0b865);height:0;transform-origin:bottom;margin-bottom:3px}
-.bars b{font-size:.74rem;color:var(--ink)}
-.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.kp div{background:var(--tint);border-radius:12px;padding:11px 12px}.kp b{display:block;font:700 1.45rem 'Newsreader',serif;color:var(--sea);line-height:1.1}.kp span{font-size:.7rem;color:var(--mut);line-height:1.3;display:block}
-.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:34px;position:relative}
-.flow::before{content:'';position:absolute;left:10%;right:10%;top:19px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--teal),var(--amber));transform:scaleX(0);transform-origin:left;transition:transform 1.8s .2s}
-.flow.in::before{transform:scaleX(1)}
-.flow div{position:relative;text-align:center;opacity:0;font-size:.84rem}.flow.in div{animation:up .6s forwards;animation-delay:calc(var(--i)*.32s + .2s)}
-.flow i{display:grid;place-items:center;width:40px;height:40px;margin:0 auto 8px;border-radius:50%;background:var(--card);border:2px solid var(--sea);font:700 .95rem 'Newsreader',serif;font-style:normal;color:var(--sea2);box-shadow:0 0 0 5px var(--bg)}
-.flow b{display:block}.flow span{color:var(--mut);font-size:.75rem;display:block;line-height:1.35}
-.pub{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-top:28px;padding-top:20px;border-top:1px solid var(--line);font-size:.8rem;color:var(--mut)}
-details{margin-top:16px;font-size:.9rem;color:var(--mut)}summary{cursor:pointer;font-weight:600;color:var(--sea)}details p{margin-top:8px;max-width:84ch}
+.fact{display:flex;gap:14px;align-items:center;padding:16px 18px}
+.fact i{width:44px;height:44px;border-radius:12px;background:var(--sand);color:var(--ocean);display:grid;place-items:center;flex:none}
+.fact small{display:block;color:var(--mute);font-size:.76rem}.fact strong{font:700 1.05rem 'Source Serif 4',serif;line-height:1.25;display:block}
+.fact a{color:var(--ocean2);font-weight:700}
+.fact.hl{background:linear-gradient(110deg,var(--deep),#0d4559);color:#fff;border-color:rgba(214,174,102,.6)}
+.fact.hl i{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#2b1d05}.fact.hl small{color:#bcd6df}.fact.hl a{color:var(--gold2)}
+
+/* research */
+.rc{padding:30px 32px;box-shadow:var(--sh2)}
+.rtop{display:grid;grid-template-columns:1.08fr .92fr;gap:34px;align-items:stretch}
+.mapf{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.mf-h{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 12px;background:var(--deep);color:#cfe3ea;font:500 .68rem 'JetBrains Mono',monospace;flex-wrap:wrap}
+.eps{display:flex;gap:5px}.eps span{padding:3px 10px;border-radius:50px;border:1px solid rgba(255,255,255,.3);color:#cfe3ea;font:500 .68rem 'JetBrains Mono',monospace;transition:.3s}.eps span.on{background:var(--gold2);border-color:var(--gold2);color:#2b1d05}
+.mf-b{position:relative;flex:1}.mf-b svg{display:block;width:100%;height:auto}
+.yr{position:absolute;right:14px;bottom:10px;text-align:right;pointer-events:none}.yr small{display:block;font:500 .62rem 'JetBrains Mono',monospace;color:var(--ocean2)}.yr b{font:700 2.6rem 'Source Serif 4',serif;line-height:1;color:var(--deep)}
+.mapf figcaption{padding:8px 12px;font:400 .66rem 'JetBrains Mono',monospace;color:var(--mute);border-top:1px solid var(--line)}
+.mapf text{font:500 9px 'JetBrains Mono',monospace;fill:#0a5568}
+.gl2{fill:none;stroke:var(--gold);stroke-width:1.2;stroke-dasharray:4 4}
+.tcl{stroke:#6f8290;stroke-width:.7;stroke-dasharray:2 4;opacity:.7}
+#shore{fill:none;stroke:var(--deep);stroke-width:2.6;stroke-linejoin:round}
+.td{fill:var(--gold);stroke:#fff;stroke-width:1.4}
+.rinfo{display:flex;flex-direction:column;gap:14px}
+.rt{display:flex;gap:14px;align-items:flex-start}
+.pg{flex:none;width:84px;border-radius:8px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh);transform:rotate(-2deg);transition:transform .35s}.pg:hover{transform:rotate(0) scale(1.05)}.pg img{width:100%;display:block}
+.jr{font:500 .7rem 'JetBrains Mono',monospace;color:var(--gold);margin-bottom:6px}
+.rinfo h3{font-size:clamp(1.1rem,1.7vw,1.35rem)}
+.au{font-size:.8rem;color:var(--ink2)}.au b{color:var(--ocean2)}
+.kp{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kp div{padding:12px 14px;border-radius:12px;background:var(--sand);border:1px solid var(--line);border-left:3px solid var(--ocean)}
+.kp div:nth-child(2){border-left-color:var(--gold)}.kp div:nth-child(3){border-left-color:var(--lagoon)}.kp div:nth-child(4){border-left-color:var(--slate)}
+.kp b{display:block;font:700 1.45rem 'Source Serif 4',serif;color:var(--deep);line-height:1.1}.kp span{font-size:.72rem;color:var(--ink2);line-height:1.35;display:block}
+.wf{display:grid;grid-template-columns:repeat(5,1fr);margin:26px 0 8px;padding-top:22px;border-top:1px solid var(--line)}
+.nd{position:relative;text-align:center;padding:0 8px}
+.nc{width:50px;height:50px;margin:0 auto 10px;border-radius:50%;background:var(--card);border:1.5px solid var(--lagoon);display:grid;place-items:center;color:var(--ocean2);position:relative;z-index:1;transition:.3s}
+.nd:hover .nc{background:var(--gold);border-color:var(--gold);color:#fff;transform:scale(1.1)}
+.nd:not(:last-child)::before{content:'';position:absolute;top:25px;left:calc(50% + 32px);width:calc(100% - 64px);height:1.5px;background:linear-gradient(90deg,var(--lagoon),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .8s}
+.rv.in .nd:not(:last-child)::before{transform:scaleX(1);transition-delay:calc(var(--i)*.35s + .4s)}
+.rv.in .nc{animation:pop2 .5s both;animation-delay:calc(var(--i)*.35s + .2s)}@keyframes pop2{from{transform:scale(.4);opacity:0}}
+.nd b{display:block;font:600 .92rem 'Source Serif 4',serif}.nd small{font-size:.74rem;color:var(--mute);line-height:1.4;display:block;margin-top:2px}
+.abs{margin-top:12px;font-size:.88rem;color:var(--ink2)}
+.abs summary{cursor:pointer;font:600 .84rem 'Figtree';color:var(--ocean2);list-style:none}.abs summary::before{content:'+ ';color:var(--gold)}.abs[open] summary::before{content:'− '}
+.abs p{margin-top:10px;max-width:92ch}
+.rfoot{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.meta{font:400 .72rem 'JetBrains Mono',monospace;color:var(--ink2);line-height:1.8}.meta b{color:var(--ocean2);font-weight:500}
+.up{margin-top:46px}.up h3{font-size:1.4rem;margin:2px 0 16px}
+.ug{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.uc{padding:18px 16px}.uc i{width:40px;height:40px;border-radius:11px;background:var(--deep);color:var(--gold2);display:grid;place-items:center;margin-bottom:12px}
+.uc b{display:block;font:600 .98rem 'Source Serif 4',serif;line-height:1.25;margin-bottom:4px}.uc small{font-size:.76rem;color:var(--ink2);line-height:1.45;display:block}
+.uc::after{content:'upcoming';position:absolute;top:12px;right:12px;font:500 .58rem 'JetBrains Mono',monospace;color:var(--gold);border:1px solid var(--gold2);border-radius:50px;padding:1px 7px}
+
 /* gis */
-.gis{display:grid;grid-template-columns:1fr 1.1fr;gap:36px;align-items:center}
-.gm{padding:14px}.gm svg{display:block;width:100%;height:auto}
-.lyr{transition:opacity .5s}.off{opacity:0}
-.dr{stroke-dasharray:1;stroke-dashoffset:1}.go .dr{animation:dw 1.8s cubic-bezier(.4,0,.2,1) forwards;animation-delay:calc(var(--d)*.5s)}
-@keyframes dw{to{stroke-dashoffset:0}}
-.tg{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px}
-.tg button{display:flex;gap:8px;align-items:center;padding:9px 15px;border-radius:50px;border:1.5px solid var(--line);background:var(--card);font-size:.82rem;font-weight:600;transition:.25s}
-.tg button i{width:11px;height:11px;border-radius:50%;background:var(--c);border:1px solid rgba(0,0,0,.15)}.tg button[aria-pressed=false]{opacity:.45}
-/* skills */
-.sk{display:grid;grid-template-columns:1.05fr 1fr;gap:20px}
-.pnl{padding:26px 28px}.pnl h3{font-size:1.25rem;margin-bottom:4px}.pnl>p{font-size:.84rem;color:var(--mut);margin-bottom:16px}
-.radar{display:block;width:100%;max-width:400px;margin:auto}
-.ax{stroke:var(--line);fill:none}.rl{font:600 11px 'Hanken Grotesk';fill:var(--ink);text-anchor:middle}
-.rp{fill:rgba(10,124,153,.22);stroke:var(--sea);stroke-width:2.2;stroke-linejoin:round;transform-origin:200px 190px;transform:scale(0);transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
-.in .rp{transform:scale(1)}.rd{fill:var(--amber);stroke:#fff;stroke-width:2;opacity:0;transition:opacity .5s 1.3s}.in .rd{opacity:1}
-.rings{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.ring{text-align:center;font-size:.78rem;font-weight:600}
-.ring svg{display:block;width:100%;max-width:92px;margin:0 auto 6px}
-.ring circle{fill:none;stroke-width:8}.ring .bg{stroke:var(--tint)}
-.ring .fg{stroke:var(--c);stroke-linecap:round;stroke-dasharray:213.6;stroke-dashoffset:213.6;transform:rotate(-90deg);transform-origin:50px 50px;transition:stroke-dashoffset 1.6s cubic-bezier(.3,.7,.2,1)}
-.ring text{font:700 20px 'Newsreader',serif;fill:var(--ink);text-anchor:middle}
-.b{margin-bottom:13px}.b div{display:flex;justify-content:space-between;font-size:.84rem;font-weight:600;margin-bottom:5px}.b span{color:var(--mut);font-weight:500}
-.b i{display:block;height:8px;border-radius:8px;background:var(--tint);overflow:hidden}
-.b i::after{content:'';display:block;height:100%;width:var(--v);border-radius:8px;background:linear-gradient(90deg,var(--sea),var(--teal));transform:scaleX(0);transform-origin:left;transition:transform 1.4s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--n)*110ms)}
-.in .b i::after{transform:scaleX(1)}
-.wide{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:34px}
-.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.tools span{padding:6px 14px;border:1px solid var(--line);background:var(--card);border-radius:50px;font-size:.8rem;font-weight:600;transition:.2s}.tools span:hover{background:var(--sea);color:#fff;border-color:var(--sea);transform:translateY(-2px)}
-/* field */
-.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;position:relative;padding-top:28px}
-.tl::before{content:'';position:absolute;left:0;right:0;top:9px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--teal),var(--amber));transform:scaleX(0);transform-origin:left;transition:transform 1.8s}
-.tl.in::before{transform:scaleX(1)}
-.tl article{position:relative;padding:20px;border-radius:16px;transition:transform .3s}.tl article:hover{transform:translateY(-4px)}
-.tl article::before{content:'';position:absolute;top:-25px;left:20px;width:15px;height:15px;border-radius:50%;background:var(--card);border:3px solid var(--amber);box-shadow:0 0 0 4px var(--bg)}
-.tl small{color:var(--sea);font-weight:700;font-size:.74rem}.tl h3{font-size:1.12rem;margin:4px 0 8px}.tl p{font-size:.84rem;color:var(--mut)}.tl a{display:inline-block;margin-top:10px;font-size:.8rem;font-weight:700;color:var(--sea)}
-.refs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.refs article{padding:24px;font-size:.86rem;border-top:4px solid var(--sea);transition:transform .3s}.refs article:hover{transform:translateY(-4px)}.refs article:nth-child(2){border-top-color:var(--teal)}.refs article:nth-child(3){border-top-color:var(--amber)}
-.refs h3{font-size:1.2rem}.refs a{display:block;color:var(--sea2);text-decoration:none;margin-top:5px;overflow-wrap:anywhere;font-weight:600}
-.ct{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.ct a{padding:17px 20px;text-decoration:none;font-weight:600;font-size:.92rem;overflow-wrap:anywhere;transition:transform .3s,box-shadow .3s}.ct a:hover{transform:translateY(-3px)}
-.ct small{display:block;color:var(--mut);font-weight:500;font-size:.72rem}
-footer{background:var(--ink);color:#9ec0cc;padding:38px 0;font-size:.85rem}
-.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
-dialog{border:0;border-radius:18px;max-width:640px;width:calc(100% - 28px);padding:24px;background:var(--card);color:var(--ink);box-shadow:0 30px 80px rgba(10,40,60,.35)}
-dialog::backdrop{background:rgba(10,37,51,.5)}dialog pre{white-space:pre-wrap;font-size:.82rem;background:var(--tint);padding:14px;border-radius:10px;margin:12px 0}
-@media(max-width:960px){.hero .w,.fig,.gis,.ab,.sk,.wide{grid-template-columns:1fr}.refs,.ct{grid-template-columns:1fr 1fr}.tl{grid-template-columns:1fr 1fr;row-gap:34px}.stats .w>div{grid-template-columns:1fr 1fr}.st:nth-child(2){border-right:0}.st:nth-child(-n+2){border-bottom:1px solid var(--line)}.map{border-right:0;border-bottom:1px solid var(--line);aspect-ratio:520/340}}
-@media(max-width:640px){section{padding:66px 0}.refs,.ct,.tl{grid-template-columns:1fr}.rings{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1fr;gap:18px}.flow::before{display:none}.flow div{text-align:left;display:flex;gap:12px}.flow i{margin:0;flex:none}.chip{display:none}.br{font-size:1rem}.tl::before,.tl article::before{display:none}.tl{padding-top:0}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.rv,.up,.hero h1 span,.flow div{opacity:1;transform:none}}
+.gis{display:grid;grid-template-columns:.9fr 1.1fr;gap:26px;align-items:center;padding:36px;border-radius:24px;color:#e2f0f3;background:linear-gradient(135deg,#071f2d,#0a4a5f 60%,#0d6f85);box-shadow:var(--sh2);overflow:hidden;position:relative}
+.gis::after{content:'';position:absolute;right:-90px;top:-90px;width:320px;height:320px;border-radius:50%;border:1px solid rgba(255,255,255,.16);box-shadow:0 0 0 34px rgba(255,255,255,.035),0 0 0 72px rgba(255,255,255,.025);pointer-events:none}
+.gis>*{position:relative;z-index:1}
+.gis .num{font:700 3rem 'Source Serif 4',serif;line-height:1;color:var(--gold2)}.gis .num small{font:500 .78rem 'JetBrains Mono',monospace;color:#bcdde4}
+.gis h2{color:#fff;font-size:clamp(1.7rem,2.8vw,2.3rem);margin:6px 0 10px}
+.hook{font:600 1.1rem 'Source Serif 4',serif;font-style:italic;color:var(--gold2);margin-bottom:10px}
+.gis p{color:#cfe6eb;font-size:.9rem;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.chips span{padding:5px 12px;border:1px solid rgba(255,255,255,.28);border-radius:50px;font:500 .7rem 'JetBrains Mono',monospace;background:rgba(255,255,255,.07)}
+.gis .btn{background:var(--card);color:var(--ocean2);border:0}
+.gis .th{display:flex;align-items:center;gap:12px;margin-top:16px;color:#bcdde4;font:500 .72rem 'JetBrains Mono',monospace;text-decoration:none}.gis .th img{width:92px;height:56px;object-fit:cover;border-radius:9px;border:1px solid rgba(255,255,255,.3);transition:transform .4s}.gis .th:hover img{transform:scale(1.06)}
+.stk{display:block;width:100%;height:auto;overflow:visible}
+.lyr{transform:translate(165px,calc(var(--r)*1px));transition:transform 1.1s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--k)*.09s);cursor:pointer}
+.sp .lyr{transform:translate(165px,calc(var(--s)*1px))}.sp .lyr.on{transform:translate(165px,calc(var(--s)*1px - 12px));transition-delay:0s;transition-duration:.35s}
+.lyr .ol{fill:none;stroke:rgba(255,255,255,.9);stroke-width:1.3}.lyr.on .ol{stroke:var(--gold2);stroke-width:2}
+.th2{fill:#041722;opacity:.55}
+.lb{opacity:0;transition:opacity .6s;transition-delay:calc(var(--k)*.12s + .7s);cursor:pointer}.sp .lb{opacity:1}
+.lb text{font:500 12.5px 'JetBrains Mono',monospace;fill:#cfe3ea;transition:fill .2s}.lb.on text{fill:var(--gold2)}.lb line{stroke:rgba(255,255,255,.35);stroke-dasharray:3 3}
+.gd{stroke:rgba(255,255,255,.28);stroke-dasharray:3 4;opacity:0;transition:opacity .8s 1.2s}.sp .gd{opacity:1}
+.gread{margin-top:8px;padding:10px 14px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);font-size:.84rem;color:#d3e8ee;min-height:46px}.gread b{color:var(--gold2);font-family:'Source Serif 4',serif;font-size:.98rem}
+.fl2{fill:none;stroke-linecap:round;stroke-dasharray:6 8;animation:flow2 1.6s linear infinite}@keyframes flow2{to{stroke-dashoffset:-28}}
+.ct2{fill:none;stroke:#fff;stroke-opacity:.8;stroke-dasharray:1;stroke-dashoffset:1}.sp .ct2{animation:dr 1.6s cubic-bezier(.4,0,.2,1) forwards;animation-delay:calc(var(--k)*.1s + 1s)}@keyframes dr{to{stroke-dashoffset:0}}
+.fdr{animation:br 4s ease-in-out infinite}@keyframes br{50%{opacity:.62}}
+.hp{transform-box:fill-box;transform-origin:center;animation:hpp 2.8s ease-in-out infinite;animation-delay:calc(var(--k)*.4s)}@keyframes hpp{50%{transform:scale(1.35);opacity:.7}}
 
-/* fieldwork panels */
-.ffig{padding:18px}
-.fw{display:flex;gap:10px;height:480px}
-.fp{position:relative;flex:1;border-radius:16px;overflow:hidden;cursor:pointer;background:linear-gradient(160deg,#0a7c99,#065c73);transition:flex .8s cubic-bezier(.2,.75,.2,1);min-width:0;isolation:isolate}
-.fp.on{flex:4.4;cursor:default}
-.fp .bgi{position:absolute;inset:0;background:var(--img) center/cover;transform:scale(1.12);transition:transform 1.6s cubic-bezier(.2,.7,.2,1),filter .6s;filter:saturate(.8) brightness(.8);z-index:-2}
-.fp.on .bgi{transform:scale(1);filter:none}.fp:not(.on):hover .bgi{transform:scale(1.2)}
-.fp::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(6,40,56,.92),rgba(6,40,56,.25) 55%,rgba(6,40,56,.35))}
-.lab{position:absolute;left:0;right:0;bottom:0;padding:20px;color:#fff;display:flex;flex-direction:column;align-items:flex-start;gap:6px;transition:opacity .3s}
-.fp:not(.on) .lab{writing-mode:vertical-rl;transform:rotate(180deg);height:100%;justify-content:flex-start;align-items:flex-start;padding:22px 0;text-align:left;left:50%;margin-left:-16px;right:auto;width:32px;gap:12px;flex-direction:row-reverse}
-.lab small{font:700 .72rem 'Hanken Grotesk';letter-spacing:.06em;background:var(--amber);color:#2a1703;padding:4px 10px;border-radius:50px;white-space:nowrap}
-.fp:not(.on) .lab small{padding:10px 4px}
-.lab h3{font-size:1.2rem;white-space:nowrap}
-.fp.on .lab{display:none}
-.det{position:absolute;left:0;right:0;bottom:0;padding:26px 28px;color:#fff;opacity:0;transform:translateY(18px);pointer-events:none;transition:opacity .4s,transform .6s}
-.fp.on .det{opacity:1;transform:none;pointer-events:auto;transition-delay:.35s}
-.det small{display:inline-block;font:700 .74rem 'Hanken Grotesk';letter-spacing:.05em;background:var(--amber);color:#2a1703;padding:4px 12px;border-radius:50px;margin-bottom:10px}
-.det h3{font-size:clamp(1.5rem,2.6vw,2.1rem);margin-bottom:8px}
-.det p{font-size:.9rem;color:#d9ebf0;max-width:60ch;margin-bottom:12px}
-.det .ch{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}.det .ch span{padding:4px 11px;border-radius:50px;background:rgba(255,255,255,.16);backdrop-filter:blur(4px);font-size:.76rem;font-weight:600}
-.det a{display:inline-flex;font-size:.82rem;font-weight:700;color:#fff;text-decoration:none;border:1.5px solid rgba(255,255,255,.5);padding:8px 16px;border-radius:50px}.det a:hover{background:#fff;color:var(--sea2)}
-.fdots{display:flex;gap:8px;justify-content:center;margin-top:14px}.fdots i{width:26px;height:4px;border-radius:4px;background:var(--line);overflow:hidden;position:relative}.fdots i.on::after{content:'';position:absolute;inset:0;background:var(--amber);transform-origin:left;animation:fill 6s linear forwards}.fw.user~.fdots i.on::after{animation:none}
-@keyframes fill{from{transform:scaleX(0)}}
-/* gis dynamic */
-.gx{display:grid;grid-template-columns:1.35fr .85fr;gap:24px;align-items:stretch}
-.gv{position:relative;overflow:hidden;padding:0}.gv svg{display:block;width:100%;height:auto}
-.wvs{animation:wvx 2.4s linear infinite}@keyframes wvx{to{transform:translateX(-26px)}}
-.grp{opacity:0;transition:opacity .5s;pointer-events:none}.grp.on{opacity:1;pointer-events:auto}
-.dr{stroke-dasharray:1;stroke-dashoffset:1}.grp.on .dr{animation:dw 1.9s cubic-bezier(.4,0,.2,1) forwards;animation-delay:calc(var(--d)*.5s)}
-.flowl{stroke-dasharray:6 8;animation:fl 1.1s linear infinite}@keyframes fl{to{stroke-dashoffset:-14}}
-.pop{transform-box:fill-box;transform-origin:center;transform:scale(0)}.grp.on .pop{animation:pp .5s cubic-bezier(.3,1.6,.5,1) forwards;animation-delay:calc(var(--d)*40ms + .6s)}@keyframes pp{to{transform:scale(1)}}
-.gread{position:absolute;left:14px;bottom:12px;background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:12px;padding:8px 13px;font-size:.8rem;font-weight:600;color:var(--sea2);box-shadow:0 8px 20px rgba(10,60,80,.12)}
-.gtabs{display:grid;gap:10px;align-content:start}
-.gtab{position:relative;text-align:left;padding:15px 18px;border-radius:16px;border:1.5px solid var(--line);background:var(--card);overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s}
-.gtab:hover{transform:translateX(4px)}.gtab b{display:block;font:600 1.08rem 'Newsreader',serif}.gtab span{display:none;font-size:.84rem;color:var(--mut);margin-top:4px}
-.gtab.on{border-color:var(--sea);box-shadow:0 14px 34px rgba(10,124,153,.18)}.gtab.on span{display:block}
-.gtab::after{content:'';position:absolute;left:0;bottom:0;height:3px;width:100%;background:linear-gradient(90deg,var(--teal),var(--amber));transform:scaleX(0);transform-origin:left}
-.gtab.on::after{animation:fill 6.5s linear forwards}.gx.user .gtab.on::after{animation:none;transform:scaleX(1)}
-/* skills extra */
-.rdp{margin-top:6px;padding:14px 16px;border-radius:14px;background:var(--tint);min-height:92px}
-.rdp b{font:600 1.05rem 'Newsreader',serif}.rdp .ch{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.rdp .ch span{padding:4px 11px;border-radius:50px;background:var(--card);border:1px solid var(--line);font-size:.76rem;font-weight:600;color:var(--sea2);animation:up .4s both}
-.rd{cursor:pointer;transition:r .2s}.rd.on{r:8;fill:var(--sea)}
-.rings.six{grid-template-columns:repeat(3,1fr);row-gap:16px}
-.term{background:#0b2533;color:#d7ecf2;border-radius:14px;padding:0;overflow:hidden;font:500 .8rem/1.75 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.term header{display:flex;gap:7px;align-items:center;padding:11px 14px;background:#12384a}.term header i{width:10px;height:10px;border-radius:50%;background:#e6685f}.term header i:nth-child(2){background:#f0b84a}.term header i:nth-child(3){background:#47c97a}.term header span{margin-left:8px;font-size:.72rem;color:#8fb3c0}
-.term pre{padding:16px 18px;white-space:pre-wrap;min-height:210px}.term .cm{color:#6fa3b5}.term .kw{color:#f0b865}.term .cur{display:inline-block;width:8px;height:1em;background:#7fd1d6;vertical-align:-2px;animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
-.comp{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.comp div{padding:14px 15px;border-radius:14px;background:var(--tint);border:1px solid var(--line);font-size:.84rem;font-weight:600;transition:transform .3s,background .3s,color .3s}
-.comp div:hover{transform:translateY(-3px);background:var(--sea);color:#fff}.comp div small{display:block;font-weight:500;color:var(--mut);font-size:.72rem}.comp div:hover small{color:#d5eef3}
-.sk3{grid-column:1/-1;display:grid;grid-template-columns:1.2fr 1fr;gap:20px}
-/* research extras */
-.r2{display:grid;grid-template-columns:230px 1fr;gap:34px;align-items:start;margin-top:34px}
-.pg1{position:relative;display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 22px 50px rgba(10,60,80,.2);background:var(--tint);cursor:pointer;transition:transform .5s cubic-bezier(.2,.8,.2,1);transform:rotate(-2deg);padding:0}
-.pg1:hover{transform:rotate(0) translateY(-6px) scale(1.03)}.pg1 img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top}
-.pg1 span{position:absolute;left:10px;bottom:10px;background:var(--card);border-radius:50px;padding:5px 12px;font-size:.72rem;font-weight:700;color:var(--sea2);box-shadow:0 6px 14px rgba(10,60,80,.2)}
-.dirs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
-.dirs article{padding:22px;border-radius:16px;transition:transform .3s}.dirs article:hover{transform:translateY(-4px)}.dirs h3{font-size:1.12rem;margin:8px 0 6px}.dirs p{font-size:.84rem;color:var(--mut)}
-.dirs svg{width:46px;height:30px;overflow:visible}.dirs path{fill:none;stroke:var(--sea);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s}.dirs .in path{stroke-dashoffset:0}.dirs article:nth-child(2) path{stroke:var(--amber)}.dirs article:nth-child(3) path{stroke:var(--teal)}
-/* cv */
-.cvx{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px;align-items:start}
-.cvc{padding:0;overflow:hidden;cursor:pointer;text-align:left;display:block;width:100%}.cvc .im{height:280px;overflow:hidden;background:var(--tint)}.cvc img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .8s}.cvc:hover img{transform:scale(1.05)}
-.cvc .bd{padding:20px 22px}.cvc h3{font-size:1.4rem;margin-bottom:6px}.cvc p{font-size:.86rem;color:var(--mut);margin-bottom:12px}
-.trn{display:grid;gap:10px}.trn article{display:flex;gap:14px;align-items:center;padding:15px 18px;border-radius:16px;transition:transform .3s}.trn article:hover{transform:translateX(5px)}
-.trn b{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--tint);color:var(--sea);font:700 1rem 'Newsreader',serif}.trn h3{font-size:1.02rem}.trn small{color:var(--mut);font-size:.78rem;line-height:1.4;display:block}
-#bt{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;border:0;background:var(--sea);color:#fff;font-size:1.1rem;box-shadow:0 12px 28px rgba(10,60,80,.3);opacity:0;transform:translateY(14px);pointer-events:none;transition:.3s;z-index:40}
-#bt.show{opacity:1;transform:none;pointer-events:auto}
-dialog.z{max-width:880px;padding:0;overflow:auto;max-height:92vh}dialog.z .zb{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:12px 18px;background:var(--card);border-bottom:1px solid var(--line)}dialog.z img{display:block;width:100%}
-@media(max-width:960px){.gx,.sk3,.cvx,.r2{grid-template-columns:1fr}.r2 .pg1{max-width:230px}.dirs{grid-template-columns:1fr}}
-@media(max-width:700px){.fw{flex-direction:column;height:auto}.fp{flex:none;height:78px;transition:height .7s cubic-bezier(.2,.75,.2,1)}.fp.on{height:470px}.fp:not(.on) .lab{writing-mode:horizontal-tb;transform:none;height:auto;flex-direction:row;left:0;right:0;margin:0;width:auto;padding:0 18px;top:0;bottom:0;align-items:center;justify-content:flex-start}.fp:not(.on) .lab small{padding:4px 10px}.rings.six{grid-template-columns:1fr 1fr 1fr}.comp{grid-template-columns:1fr}}
+/* skills box */
+.sbox{padding:30px 32px;box-shadow:var(--sh2);display:grid;grid-template-columns:minmax(300px,470px) 1fr;gap:34px;align-items:center}
+.cs{width:100%;height:auto;display:block;overflow:visible}
+.lk{stroke:var(--line);stroke-width:2;stroke-dasharray:5 6;animation:flow2 3s linear infinite}
+.hb{fill:var(--card);stroke:var(--gold);stroke-width:2}
+.hbt{font:700 13px 'Source Serif 4',serif;fill:var(--deep);text-anchor:middle}.hbs{font:500 8.5px 'JetBrains Mono',monospace;fill:var(--mute);text-anchor:middle}
+.dm{cursor:pointer;outline:none}
+.dm .nd2{stroke:#fff;stroke-width:3;transition:transform .35s cubic-bezier(.2,.7,.2,1);transform-box:fill-box;transform-origin:center}
+.dm:hover .nd2,.dm.on .nd2{transform:scale(1.08)}
+.dm .halo{fill:none;stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center}
+.dm.on .halo{opacity:1;animation:halo 2.4s ease-out infinite}@keyframes halo{from{transform:scale(.92);opacity:.9}to{transform:scale(1.28);opacity:0}}
+.dm text{text-anchor:middle;fill:#fff;pointer-events:none}.dm .l1,.dm .l2{font:600 10px 'JetBrains Mono',monospace}.dm .gi{font:900 17px 'Font Awesome 6 Free'}
+.dm .orb{animation:spin 46s linear infinite}.dm:hover .orb{animation-play-state:paused}.dm:not(.on) .orb{opacity:.38}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sat{stroke:#fff;stroke-width:1.5;cursor:pointer;transition:transform .2s}.sat:hover{transform:scale(1.5)}
+.sat{transform-box:fill-box;transform-origin:center}
+.lgd{display:flex;gap:16px;justify-content:center;margin-top:6px;font:500 .68rem 'JetBrains Mono',monospace;color:var(--mute)}.lgd i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.pnx{display:none;border-top:4px solid var(--c)}
+.pnx.on{display:block;animation:pnin .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes pnin{from{opacity:0;transform:translateX(16px)}}
+.pnx .ic{width:46px;height:46px;border-radius:13px;background:var(--c);color:#fff;display:grid;place-items:center;margin:16px 0 12px}
+.pnx h3{font-size:1.4rem;margin-bottom:6px}.pnx>p{font-size:.88rem;color:var(--ink2);margin-bottom:12px}
+.rdb{font:500 .72rem 'JetBrains Mono',monospace;color:var(--ocean2);background:var(--sand);border-radius:9px;padding:7px 11px;margin-bottom:12px;min-height:32px}
+.cp{list-style:none;counter-reset:c;display:grid;grid-template-columns:1fr 1fr;gap:3px 18px}
+.cp li{counter-increment:c;position:relative;padding:6px 0 6px 28px;font-size:.84rem;color:var(--ink2);border-bottom:1px dashed var(--line);opacity:0;animation:up .5s forwards;animation-delay:calc(var(--k)*70ms);transition:color .2s,background .2s}
+.cp li::before{content:counter(c);position:absolute;left:0;top:7px;width:19px;height:19px;border-radius:50%;background:var(--c);color:#fff;font:600 .62rem 'JetBrains Mono',monospace;display:grid;place-items:center}
+.cp li.hl{color:var(--deep);font-weight:600;background:var(--gold-l)}
+.tk{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:14px}.tk small{font:500 .68rem 'JetBrains Mono',monospace;color:var(--gold);width:100%}
+.tk span{padding:5px 12px;border-radius:50px;background:var(--deep);color:#e1eef2;font:500 .74rem 'JetBrains Mono',monospace;transition:.2s}.tk span.hl{background:var(--gold);color:#2b1d05}
 
-.fpie{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;padding:30px 34px}
-.pw{max-width:470px;width:100%;margin:auto}.pw svg{display:block;width:100%;height:auto;overflow:visible}
-.sl{cursor:pointer;outline:none;transform:translate(var(--tx,0),var(--ty,0));transition:transform .6s cubic-bezier(.2,.9,.3,1.2)}
-.si{transform-origin:200px 200px;opacity:0}.in .si{animation:slin .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--k)*.16s)}
-@keyframes slin{from{opacity:0;transform:rotate(-28deg) scale(.82)}to{opacity:1}}
-.sl .ov{fill:rgba(6,40,56,.5);transition:fill .5s}.sl:hover .ov{fill:rgba(6,40,56,.26)}.sl.on .ov{fill:rgba(6,40,56,.06)}
-.sl .ed{fill:none;stroke:#fff;stroke-width:3;transition:stroke .4s,stroke-width .4s}.sl.on .ed{stroke:var(--amber);stroke-width:4}
-.sl:focus-visible .ed{stroke:var(--amber);stroke-width:5}
-.sl text{fill:#fff;text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:rgba(6,40,56,.55);stroke-width:3px;stroke-linejoin:round;font-family:'Newsreader',serif}
-.sl .t1{font-size:15px;font-weight:700}.sl .t2{font-size:12px;font-weight:500;font-family:'Hanken Grotesk',sans-serif}
-.hubr{fill:none;stroke:var(--amber);stroke-width:1.6;stroke-dasharray:3 6;transform-origin:200px 200px;animation:hs 24s linear infinite}@keyframes hs{to{transform:rotate(360deg)}}
-.hubc{fill:#fff;stroke:var(--line);stroke-width:2;filter:drop-shadow(0 6px 14px rgba(10,60,80,.22))}
-.hn{font:700 40px 'Newsreader',serif;fill:var(--sea);text-anchor:middle}.hs{font:700 9px 'Hanken Grotesk',sans-serif;letter-spacing:.06em;fill:var(--mut);text-anchor:middle}
-.pdt>div{animation:up .6s cubic-bezier(.2,.7,.2,1) both}
-.pdt .bdg{display:inline-block;font:700 .76rem 'Hanken Grotesk';letter-spacing:.04em;background:var(--amber);color:#2a1703;padding:5px 13px;border-radius:50px;margin-bottom:12px}
-.pdt h3{font-size:clamp(1.6rem,2.8vw,2.2rem);margin-bottom:10px}.pdt p{color:var(--mut);margin-bottom:14px;max-width:56ch}
-.pdt .ch{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.pdt .ch span{padding:6px 13px;border-radius:50px;background:var(--tint);border:1px solid var(--line);font-size:.8rem;font-weight:600;color:var(--sea2)}
-.fdots{display:flex;gap:8px;justify-content:center;margin-top:16px}.fdots i{width:28px;height:4px;border-radius:4px;background:var(--line);overflow:hidden;position:relative}.fdots i.on::after{content:'';position:absolute;inset:0;background:var(--amber);transform-origin:left;animation:fill 6s linear forwards}
-#fpc.user~.fdots i.on::after{animation:none}
-@keyframes fill{from{transform:scaleX(0)}}
-@media(max-width:960px){.fpie{grid-template-columns:1fr;padding:22px 18px}}
-</style></head><body>
-<nav><div class="w"><a class="br" href="#top">Anindo Paul Sourav</a>
-<div class="lk" id="lk"><a href="#about">About</a><a href="#research">Research</a><a href="#gis">GIS</a><a href="#skills">Skills</a><a href="#field">Fieldwork</a><a href="#cv">CV</a><a href="#refs">References</a><a href="#contact">Contact</a></div></div><div id="pg"></div></nav>
+/* square slice charts */
+.chart{display:grid;grid-template-columns:minmax(280px,460px) 1fr;gap:38px;align-items:center}
+.sqc{border-radius:20px;overflow:hidden;box-shadow:var(--sh2);background:var(--deep);aspect-ratio:1;width:100%;max-width:460px;margin:auto}
+.sqc svg{display:block;width:100%;height:100%}
+.pns{min-height:300px}
+.pn{display:none;padding:26px 28px;border:1px solid var(--line);border-radius:20px;background:var(--card);box-shadow:var(--sh);border-top:4px solid var(--c,var(--ocean))}
+.pn.on{display:block;animation:pnin .45s cubic-bezier(.2,.7,.2,1)}
+.pn .ic{width:44px;height:44px;border-radius:12px;background:var(--c,var(--ocean));color:#fff;display:grid;place-items:center;margin-bottom:12px}
+.pn h3{font-size:1.35rem;margin-bottom:8px}.pn p{font-size:.9rem;color:var(--ink2);margin-bottom:12px}
+.pn .bd{font:500 .7rem 'JetBrains Mono',monospace;color:var(--gold);display:block;margin-bottom:8px}
+.pn small.o{display:block;color:var(--ocean2);font-weight:600;font-size:.8rem;margin-bottom:8px}
+.fc{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.fc span{padding:3px 10px;border-radius:50px;background:var(--sand);border:1px solid var(--line);font:500 .66rem 'JetBrains Mono',monospace;color:var(--ocean2)}
+.in .sl{animation:fi2 .7s both;animation-delay:calc(var(--k)*.13s)}@keyframes fi2{from{opacity:0;transform:scale(.94)}}
+.sl{cursor:pointer;outline:none;transform-origin:50px 50px}
+.sl image{transition:filter .4s}.sl:not(.on) image{filter:grayscale(.8) brightness(.9)}
+.sl .ov{fill:rgba(10,42,59,.5);transition:fill .3s}.sl:hover .ov{fill:rgba(10,42,59,.24)}.sl.on .ov{fill:rgba(10,42,59,.03)}
+.sl .bd2{fill:none;stroke:var(--gold2);stroke-width:1.5;opacity:0;transition:opacity .3s}.sl.on .bd2{opacity:1}
+.sl text{fill:#fff;text-anchor:middle;pointer-events:none;font-family:'JetBrains Mono',monospace;paint-order:stroke;stroke:rgba(10,42,59,.5);stroke-width:.45px}
+.sl .t1{font-size:3.6px;font-weight:600}.sl .t2{font-size:2.6px}.sl.on .t1{font-size:4px}
+.sl .ti{stroke:none;font-size:7px}.ti.fs{font-family:'Font Awesome 6 Free'!important;font-weight:900}.ti.fb{font-family:'Font Awesome 6 Brands'!important;font-weight:400}
+.rays line{stroke:var(--card);stroke-width:1.2;stroke-linecap:round}
+.gt line{stroke:#fff;stroke-width:.3;opacity:.7}.gt rect{fill:none;stroke:#fff;stroke-width:.25;opacity:.55}
+.hubc{fill:var(--card);stroke:var(--gold);stroke-width:.6}.hubt{font:700 6px 'Source Serif 4',serif;fill:var(--deep);text-anchor:middle}.hubs{font:500 2.1px 'JetBrains Mono',monospace;fill:var(--mute);text-anchor:middle}.nar{fill:var(--gold)}
+.scan{fill:rgba(214,174,102,.14);transform-origin:50px 50px;animation:spin 10s linear infinite;pointer-events:none}
+.cc{display:grid;grid-template-columns:.78fr 1.22fr;gap:26px;align-items:start}
+.cv{overflow:hidden;cursor:pointer;box-shadow:var(--sh2)}
+.cv .im{height:290px;overflow:hidden;background:var(--sand)}.cv img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .6s}.cv:hover img{transform:scale(1.04)}
+.cv .b{padding:22px 24px}.cv h3{font-size:1.55rem;margin-bottom:8px}.cv p{font-size:.86rem;color:var(--ink2);margin-bottom:12px}
+.fl{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}.fl span{padding:5px 11px;background:var(--sand);border-radius:50px;font:500 .7rem 'JetBrains Mono',monospace;color:var(--ocean2)}
+.tn h3.t{font-size:1.25rem;margin-bottom:14px}.tn h3.t small{display:block;font:500 .72rem 'JetBrains Mono',monospace;color:var(--gold);margin-bottom:4px}
+.tr{display:grid;grid-template-columns:minmax(230px,280px) 1fr;gap:22px;align-items:center}
 
-<header class="hero" id="top"><div class="w"><div>
-<span class="live up"><i></i>University of Barishal · open to funded MS opportunities</span>
-<h1 id="nm" aria-label="Anindo Paul Sourav"></h1>
-<div class="role up" style="animation-delay:.7s">Geospatial researcher · coastal change</div>
-<p class="l up" style="animation-delay:.85s">Graduate Research Assistant at the Geochemical Research Laboratory. I measure how Bangladesh’s coasts and rivers move, using satellite time series, GIS, DSAS and machine learning, and turn those measurements into forecasts people can plan around.</p>
-<div class="tag up" style="animation-delay:.95s"><span>Shoreline change</span><span>Remote sensing</span><span>DSAS</span><span>Machine learning</span></div>
-<div class="row up" style="animation-delay:1.05s"><a class="btn p" href="#research">See the research</a><a class="btn" href="gis-analysis.html">GIS analyses</a><a class="btn" href="https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/image/Anindo_Paul_Sourav_CV-1.png" target="_blank" rel="noopener">View CV</a></div></div>
-<div class="ph up" style="animation-delay:.4s"><img src="https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/anindo.png.png" alt="Anindo Paul Sourav"><div class="chip c1"><b>Coastal systems</b>Geospatial research</div><div class="chip c2"><b>Coastal Engineering</b>Q1 · first author</div></div></div>
-<div class="waves" aria-hidden="true"><svg viewBox="0 0 1200 90" preserveAspectRatio="none"><path d="M0 45Q150 5 300 45T600 45T900 45T1200 45V90H0Z" fill="#cfe9ef"/></svg><svg viewBox="0 0 1200 90" preserveAspectRatio="none"><path d="M0 55Q150 20 300 55T600 55T900 55T1200 55V90H0Z" fill="#b8dfe8"/></svg></div></header>
+/* refs */
+.rf{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.r{display:flex;flex-direction:column;padding:26px;border-top:4px solid var(--ocean)}
+.r small{color:var(--mute);font:500 .7rem 'JetBrains Mono',monospace}.r h3{font-size:1.3rem;margin:6px 0 2px}.r .ro{color:var(--ocean);font-weight:700;font-size:.9rem;margin-bottom:8px}.r .dp{font-size:.85rem;color:var(--ink2);margin-bottom:16px}
+.r .ct{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);display:grid;gap:7px;font-size:.85rem}
+.r .ct a{text-decoration:none;overflow-wrap:anywhere}.r .ct a:hover{color:var(--ocean)}.r .ct i{color:var(--ocean);width:18px}
+.pr{display:flex;gap:8px;margin-top:14px}.pr a{flex:1;text-align:center;padding:9px;border:1px solid var(--line);border-radius:10px;font-size:.78rem;font-weight:600;text-decoration:none;transition:.2s}.pr a:hover{background:var(--gold-l);border-color:var(--gold)}
 
-<div class="stats"><div class="w"><div class="card">
-<div class="st"><b data-n="1">0</b><span>Q1 first-author paper</span></div><div class="st"><b data-n="10">0</b><span>GIS analyses</span></div><div class="st"><b data-n="4">0</b><span>Field expeditions</span></div><div class="st"><b>3.62</b><span>Bachelor’s CGPA / 4.00</span></div></div>
-<div class="tick" aria-hidden="true"><div><span>Shoreline change</span><i>◆</i><span>DSAS</span><i>◆</i><span>Remote sensing</span><i>◆</i><span>Landsat</span><i>◆</i><span>Random Forest</span><i>◆</i><span>River morphodynamics</span><i>◆</i><span>Coastal vulnerability</span><i>◆</i><span>Shoreline change</span><i>◆</i><span>DSAS</span><i>◆</i><span>Remote sensing</span><i>◆</i><span>Landsat</span><i>◆</i><span>Random Forest</span><i>◆</i><span>River morphodynamics</span><i>◆</i><span>Coastal vulnerability</span><i>◆</i></div></div></div></div>
+/* contact (themed) */
+#contact{background:radial-gradient(900px 500px at 85% 10%,rgba(214,174,102,.14),transparent 70%),linear-gradient(160deg,#071f2d,#0a3a4f 60%,#0a2a3b);color:#d7e8ee;border:0;overflow:hidden}
+#contact::before{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px) 0 0/34px 34px,linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px) 0 0/34px 34px}
+#contact .kick{color:var(--gold2)}#contact h2{color:#fff}#contact h2 em{color:var(--gold2)}#contact .sh p{color:#b5cfd8}
+.cg{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.chs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chs a,.chs>div{display:flex;gap:12px;align-items:center;padding:14px 16px;text-decoration:none;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:14px;transition:.25s;color:#e7f2f5}
+.chs a:hover{background:rgba(214,174,102,.14);border-color:var(--gold2);transform:translateY(-3px)}
+.chs i{width:38px;height:38px;border-radius:10px;background:rgba(214,174,102,.16);color:var(--gold2);display:grid;place-items:center;flex:none}
+.chs small{display:block;color:#8fb3c0;font:500 .64rem 'JetBrains Mono',monospace}.chs strong{font-size:.84rem;overflow-wrap:anywhere}
+.globe{position:relative;max-width:380px;margin:auto}.globe svg{display:block;width:100%;height:auto;overflow:visible}
+.globe .gr{fill:rgba(255,255,255,.03);stroke:rgba(214,174,102,.55);stroke-width:1.4}
+.globe .mer,.globe .par{fill:none;stroke:rgba(255,255,255,.22);stroke-width:1}
+.globe .ring2{fill:none;stroke:var(--gold2);stroke-dasharray:3 9;opacity:.6;transform-origin:180px 180px;animation:spin 40s linear infinite}
+.ping{fill:none;stroke:var(--gold2);stroke-width:1.6;transform-box:fill-box;transform-origin:center;animation:ping 2.6s ease-out infinite}.ping.b{animation-delay:1.3s}
+@keyframes ping{from{transform:scale(.3);opacity:1}to{transform:scale(3.4);opacity:0}}
+.globe .pin{fill:var(--gold2);stroke:#fff;stroke-width:1.6}
+.globe .cx{stroke:rgba(214,174,102,.6);stroke-width:1;stroke-dasharray:3 4}
+.globe text{font:500 11px 'JetBrains Mono',monospace;fill:#e7f2f5}.globe .sub{font-size:8.5px;fill:#8fb3c0}
 
-<section id="about"><div class="w"><div class="ab">
-<div class="rv"><h2>Evidence-first coastal science</h2>
-<p>I work at the intersection of <strong>coastal geomorphology, remote sensing and spatial modelling</strong>. Multi-temporal satellite imagery, GIS, DSAS and machine learning let me examine shoreline change, erosion–accretion, river morphodynamics, mangroves and coastal vulnerability.</p>
-<p>I am first author of a peer-reviewed article in <a href="https://doi.org/10.1016/j.coastaleng.2026.105134" target="_blank" rel="noopener"><strong>Coastal Engineering</strong></a> on shoreline dynamics and multi-model prediction along Bhola Island. My goal is reliable, reproducible geospatial evidence for coastal management and climate adaptation.</p></div>
-<div class="facts rv"><div class="card fact"><b>R</b><div><small>Current role</small><strong>Graduate Research Assistant</strong><small>Geochemical Research Laboratory, University of Barishal</small></div></div>
-<div class="card fact"><b>M</b><div><small>Academic status</small><strong>Master’s thesis research</strong><small>Geology &amp; Mining, University of Barishal</small></div></div>
-<div class="card fact"><b>B</b><div><small>Bachelor’s result</small><strong>3.62 / 4.00 CGPA</strong><small>Geology &amp; Mining</small></div></div></div></div></div></section><section id="research" class="alt"><div class="w">
-<div class="rv"><h2>Bhola Island is losing its coast. Watch it move.</h2><p class="lede">Published in <em>Coastal Engineering</em> (Elsevier, Q1). Press play to watch the shoreline retreat from 2026 to 2050 at the paper’s mean long-term rate.</p></div>
-<div class="card fig rv">
-<div class="map"><svg id="ms" viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Animated schematic of shoreline retreat from 2026 to 2050 along Bhola Island">
-<defs><pattern id="wv" width="26" height="14" patternUnits="userSpaceOnUse"><path d="M0 7q6.5-6 13 0t13 0" fill="none" stroke="#0a7c99" stroke-opacity=".16"/></pattern><pattern id="gr" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#0a7c99" stroke-opacity=".12"/></pattern></defs>
-<rect width="520" height="340" fill="#dbeff4"/><rect width="520" height="340" fill="url(#wv)"/>
-<path id="land" fill="#ece6c8"/><path id="los" fill="#d98a2b" opacity=".28"/><rect width="520" height="340" fill="url(#gr)"/>
-<g id="gh" fill="none" stroke="#065c73" stroke-opacity=".5" stroke-dasharray="4 4"></g><g id="tr"></g>
-<path id="sh" fill="none" stroke="#d98a2b" stroke-width="3.4" stroke-linejoin="round"/>
-<text x="96" y="326" font-size="10" fill="#065c73" font-family="Hanken Grotesk" font-weight="600">Dashed: 2026 · 2030 · 2040 · 2050 positions</text></svg>
-<div class="hud"><span>YEAR</span><b id="yr">2026</b><em id="rt">0 m retreat</em></div></div>
-<div class="side"><h3>Spatiotemporal shoreline dynamics and multi-model prediction using DSAS and machine learning along the Bhola island coast, Bangladesh</h3>
-<p class="au"><b>Anindo Paul Sourav</b> and 8 co-authors · 2026 · vol. 212 · 105134</p>
-<div class="ctl"><button class="pl" id="pb" aria-label="Play or pause the animation">▶</button><input type="range" id="rg" min="0" max="1000" value="0" aria-label="Year slider, 2026 to 2050"></div>
-<div class="yc" id="yc"><button data-p="0">2026</button><button data-p="167">2030</button><button data-p="583">2040</button><button data-p="1000">2050</button></div>
-<div class="bars" id="bars" aria-label="Cumulative retreat by forecast year"><div><i></i><b>0</b>2026</div><div><i></i><b>0</b>2030</div><div><i></i><b>0</b>2040</div><div><i></i><b>0</b>2050</div></div>
-<div class="kp"><div><b data-t="33.73" data-d="2">0</b><span>m/yr mean loss</span></div><div><b data-t="2244" data-d="0">0</b><span>transects, 7 segments</span></div><div><b data-t="33.49" data-d="2">0</b><span>m RMSE, Random Forest</span></div></div></div></div>
-<p class="cap">Fig. 1 · Schematic illustration. Coastline shape is stylised; bars show cumulative retreat at the reported mean rate of ≈33.73 m/yr, not the paper’s per-segment forecasts.</p>
-<div class="r2 rv"><button class="pg1" type="button" data-zoom="https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/A.P%20Sourav%20et%20al-images-0.jpg" aria-label="Open the first page of the paper"><img loading="lazy" src="https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/A.P%20Sourav%20et%20al-images-0.jpg" alt="First page of the Coastal Engineering article"><span>First page · tap to enlarge</span></button><div><div class="flow rv" id="fl"><div style="--i:0"><i>1</i><b>Landsat</b><span>Multi-temporal imagery</span></div><div style="--i:1"><i>2</i><b>MNDWI</b><span>Shoreline extraction</span></div><div style="--i:2"><i>3</i><b>DSAS</b><span>2,244 transects</span></div><div style="--i:3"><i>4</i><b>ML models</b><span>Random Forest performed best</span></div><div style="--i:4"><i>5</i><b>Forecasts</b><span>2026, 2030, 2040, 2050</span></div></div>
-<div class="pub rv"><span>DOI 10.1016/j.coastaleng.2026.105134 · Impact Factor 5.6</span><div class="row"><a class="btn a" href="https://doi.org/10.1016/j.coastaleng.2026.105134" target="_blank" rel="noopener">Read the paper</a><button class="btn" id="cb">Cite</button></div></div>
-<details class="rv"><summary>Abstract</summary><p>This study examines long-term shoreline dynamics along the Bhola Island coast, assessing erosion and accretion and forecasting shoreline positions for 2026, 2030, 2040 and 2050. Landsat imagery, MNDWI shoreline extraction, DSAS and multiple machine-learning models were combined. Across 2,244 transects in seven segments the coast lost about 33.73 m/year on average, and Random Forest gave the strongest reported performance (RMSE about 33.49 m).</p></details>
-</div></div><div class="dirs">
-<article class="card rv"><svg viewBox="0 0 46 30"><path pathLength="1" d="M2 8C12 0 18 16 26 8S38 4 44 10M2 22C12 14 18 30 26 22S38 18 44 24"/></svg><h3>River morphodynamics</h3><p>Channel migration, bank erosion, sediment connectivity and multi-temporal river corridor change.</p></article>
-<article class="card rv"><svg viewBox="0 0 46 30"><path pathLength="1" d="M2 20Q12 4 23 14T44 6M2 28H44"/></svg><h3>Coastal sediment dynamics</h3><p>Nearshore transport, shoreline response and how waves, tides and landforms interact.</p></article>
-<article class="card rv"><svg viewBox="0 0 46 30"><path pathLength="1" d="M4 26L14 12L24 20L34 6L42 14"/></svg><h3>Coastal systems under change</h3><p>Combining Earth observation, field evidence and spatial models for evolving coasts.</p></article></div></div></section><section id="gis"><div class="w">
-<div class="rv"><h2>GIS &amp; spatial analysis, in motion</h2><p class="lede">One coast, four ways of reading it. The map switches by itself, or pick a view yourself and hover the bars in the hotspot view.</p></div>
-<div class="gx rv" id="gx"><div class="card gv"><svg id="gsv" viewBox="0 0 520 360" role="img" aria-label="Dynamic schematic coastal GIS map with four analysis views">
-<defs><pattern id="gw" width="26" height="14" patternUnits="userSpaceOnUse"><path d="M0 7q6.5-6 13 0t13 0" fill="none" stroke="#0a7c99" stroke-opacity=".22"/></pattern><clipPath id="gcl"><rect id="gcr" x="0" y="0" width="0" height="360"/></clipPath></defs>
-<rect width="520" height="360" fill="#d3ecf2"/><g class="wvs"><rect x="0" y="0" width="560" height="360" fill="url(#gw)"/></g>
-<path id="gland" fill="#ece6c8"/><path id="gcont" fill="none" stroke="#b9ad7a" stroke-opacity=".55"/>
-<g id="gm0" class="grp"></g><g id="gm1" class="grp"></g><g id="gm2" class="grp"></g>
-<g id="gm3" class="grp"><g clip-path="url(#gcl)"><rect width="520" height="360" fill="#0b2533"/><path id="gland2" fill="#f6f3e6"/></g><line id="gscan" y1="0" y2="360" stroke="#d98a2b" stroke-width="2.5"/></g>
-<text x="16" y="26" font-family="Newsreader" font-size="15" font-weight="600" fill="#065c73" id="gttl" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"></text></svg>
-<div class="gread" id="gread">Hover a bar to read a transect</div></div>
-<div class="gtabs" id="gtabs">
-<button class="gtab on"><b>Shoreline change</b><span>Multi-date shorelines extracted from satellite images show exactly where the coast has moved.</span></button>
-<button class="gtab"><b>Erosion–accretion hotspots</b><span>DSAS transects rate every point along the coast: red bars are erosion, teal bars are accretion.</span></button>
-<button class="gtab"><b>River morphodynamics</b><span>Channel migration, bank shifts and mangrove response near the river mouth.</span></button>
-<button class="gtab"><b>Satellite classification</b><span>A water index separates water from land, pixel by pixel, as the scan sweeps the scene.</span></button>
-<a class="btn p" href="gis-analysis.html" style="justify-self:start;margin-top:6px">Explore all GIS analyses</a></div></div>
-<p class="cap">Fig. 2 · Illustrative schematic, not measured data. The full analyses page holds the real maps and methods.</p></div></section><section id="skills" class="alt"><div class="w">
-<div class="rv"><h2>Skills &amp; methods</h2><p class="lede">Self-assessed depth of working experience, shown as a capability radar, proficiency rings, method bars and a live code snippet. Tap a radar dot to see what sits behind it.</p></div>
-<div class="sk">
-<div class="card pnl rv" id="rd"><h3>Capability radar</h3><p>Where my research strengths sit across the workflow.</p><svg class="radar" id="rsv" viewBox="0 0 400 380" role="img" aria-label="Radar chart of six research capabilities"></svg><div class="rdp" id="rdp"></div></div>
-<div class="card pnl rv" id="rn"><h3>Tool proficiency</h3><p>Primary software and platforms.</p>
-<div class="rings six" id="rgs"></div>
-<div class="tools"><span>ArcGIS Pro</span><span>ArcMap</span><span>QGIS</span><span>DSAS</span><span>Landsat</span><span>Google Colab</span><span>Excel</span><span>Word</span><span>PowerPoint</span></div></div>
-<div class="card pnl wide rv" id="bw"><div><h3>Methods</h3><p>Remote sensing and coastal analysis.</p>
-<div class="b" style="--v:90%;--n:0"><div>MNDWI shoreline extraction<span>90%</span></div><i></i></div><div class="b" style="--v:88%;--n:1"><div>Change detection &amp; spectral indices<span>88%</span></div><i></i></div><div class="b" style="--v:92%;--n:2"><div>DSAS: NSM, EPR, LRR, SCE<span>92%</span></div><i></i></div><div class="b" style="--v:78%;--n:3"><div>Coastal vulnerability indices<span>78%</span></div><i></i></div></div>
-<div><h3>Modelling</h3><p>Statistics and machine learning.</p>
-<div class="b" style="--v:84%;--n:0"><div>Random Forest, XGBoost, LightGBM<span>84%</span></div><i></i></div><div class="b" style="--v:70%;--n:1"><div>LSTM, GRU and SVR<span>70%</span></div><i></i></div><div class="b" style="--v:72%;--n:2"><div>Spatial statistics &amp; STATA<span>72%</span></div><i></i></div><div class="b" style="--v:78%;--n:3"><div>Scientific writing &amp; figures<span>78%</span></div><i></i></div></div></div>
-<div class="sk3">
-<div class="rv" id="tm"><div class="term"><header><i></i><i></i><i></i><span>shoreline_forecast.py · illustrative workflow</span></header><pre id="cd2" aria-label="Illustrative Python workflow for a Random Forest shoreline forecast"></pre></div></div>
-<div class="card pnl rv"><h3>Research toolkit</h3><p>What I bring to a project beyond the software.</p><div class="comp"><div>Literature review<small>Synthesis across studies</small></div><div>Field data collection<small>Strike, dip, GPS, sampling</small></div><div>Data visualisation<small>Maps, charts, publication figures</small></div><div>Technical reporting<small>Reports and manuscripts</small></div><div>Model validation<small>RMSE-based evaluation</small></div><div>Collaboration<small>Multi-author research</small></div></div></div></div>
-</div></div></section><section id="field"><div class="w">
-<div class="rv"><h2>Fieldwork</h2><p class="lede">Four years of geological fieldwork, shown as one chart. Each slice is an expedition: select it to read the findings.</p></div>
-<div class="card fpie rv" id="fpc"><div class="pw"><svg id="psv" viewBox="0 0 400 400" role="group" aria-label="Pie chart of four field expeditions, one slice per year"></svg></div><div class="pdt" id="pdt" aria-live="polite"></div></div>
-<div class="fdots" id="fd"><i class="on"></i><i></i><i></i><i></i></div>
-<p class="cap">Fig. 3 · Field expeditions from the Chittagong hills to the Sylhet Trough, first to fourth year.</p></div></section><section id="cv" class="alt"><div class="w"><div class="rv"><h2>CV &amp; training</h2><p class="lede">A concise two-page CV, plus technical training and recognition.</p></div>
-<div class="cvx"><button class="card cvc rv" type="button" data-zoom="https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/image/Anindo_Paul_Sourav_CV-1.png|https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/image/Anindo_Paul_Sourav_CV-2.png"><div class="im"><img loading="lazy" src="https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/image/Anindo_Paul_Sourav_CV-1.png" alt="Preview of the CV, page one"></div><div class="bd"><h3>Curriculum Vitae</h3><p>Academic background, research experience, technical skills, field experience and credentials.</p><span class="btn p">Open both pages</span></div></button>
-<div class="trn rv"><article class="card"><b>Py</b><div><h3>Data Science with Python · 80 h</h3><small>Dept. of CSE, University of Barishal · EDGE / BCC / ICT Division</small></div></article><article class="card"><b>Es</b><div><h3>Getting Started with Spatial Analysis</h3><small>ESRI Web Course · hot spot analysis and GIS workflows</small></div></article><article class="card"><b>St</b><div><h3>Basic Data Analysis on STATA</h3><small>Bangladesh Research Society · 2024–2025</small></div></article><article class="card"><b>GE</b><div><h3>Green Energy Olympiad 2025 · Pioneer Round</h3><small>Top 50 across Bangladesh · Dhaka, 19 April 2025</small></div></article><article class="card"><b>YC</b><div><h3>International Youth Conference 2025</h3><small>11th edition · hybrid, Los Angeles · 1–4 May 2025</small></div></article></div></div></div></section><section id="refs" ><div class="w"><div class="rv"><h2>Academic references</h2><p class="lede">For research and graduate-study enquiries.</p></div>
-<div class="refs rv">
-<article class="card"><h3>Dr. Dhiman Kumer Roy</h3><p class="mut">Professor, Geology &amp; Mining, University of Barishal</p><a href="mailto:dhimans14@yahoo.com">dhimans14@yahoo.com</a><a href="tel:+8801779246902">+8801779246902</a></article>
-<article class="card"><h3>Sukhen Goswami</h3><p class="mut">Associate Professor, Geology &amp; Mining, University of Barishal</p><a href="mailto:sgoswami@bu.ac.bd">sgoswami@bu.ac.bd</a><a href="tel:+8801744555917">+8801744555917</a></article>
-<article class="card"><h3>Ripon Kumar Paul</h3><p class="mut">Assistant Professor, HRM, Khulna University</p><a href="mailto:ripon.paul@hrm.ku.ac.bd">ripon.paul@hrm.ku.ac.bd</a><a href="tel:+8801912380403">+8801912380403</a></article></div></div></section><section id="contact" class="alt"><div class="w"><div class="rv"><h2>Let’s work together</h2><p class="lede">Open to research collaboration and funded MS positions in coastal and environmental geoscience.</p></div>
-<div class="ct rv"><a class="card" href="mailto:anindo.glm@gmail.com"><small>Email</small>anindo.glm@gmail.com</a><a class="card" href="https://www.linkedin.com/in/anindo046/" target="_blank" rel="noopener"><small>LinkedIn</small>anindo046</a><a class="card" href="https://github.com/anindo46" target="_blank" rel="noopener"><small>GitHub</small>anindo46</a><a class="card" href="https://orcid.org/0009-0004-8371-6537" target="_blank" rel="noopener"><small>ORCID</small>0009-0004-8371-6537</a><a class="card" href="https://www.scopus.com/authid/detail.uri?authorId=60789254800" target="_blank" rel="noopener"><small>Scopus</small>60789254800</a><a class="card" href="tel:+8801701026866"><small>Phone · Barishal, Bangladesh</small>+880 1701-026866</a></div></div></section><footer><div class="w">© 2026 Anindo Paul Sourav · Graduate Research Assistant, Geochemical Research Laboratory, University of Barishal</div></footer><button id="bt" aria-label="Back to top">↑</button>
-<dialog id="zm" class="z"><div class="zb"><b>Preview</b><button class="btn" onclick="zm.close()">Close</button></div><div id="zi"></div></dialog><dialog id="cd"><b>Cite (APA)</b><pre id="ap">Sourav, A. P., Ahmed, M., Islam, M. M., Alam, M., Satil, U. A., Khan, A., Hasan, I., Mimmi, N. N., &amp; Roy, D. K. (2026). Spatiotemporal shoreline dynamics and multi-model prediction using DSAS and machine learning along the Bhola island coast, Bangladesh. Coastal Engineering, 212, 105134. https://doi.org/10.1016/j.coastaleng.2026.105134</pre><div class="row"><button class="btn p" id="cp2">Copy</button><button class="btn" onclick="cd.close()">Close</button></div></dialog><script>
-var $=function(i){return document.getElementById(i)},NS='http://www.w3.org/2000/svg',RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
-function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+footer{background:#061a26;color:#9fc2cf;padding:44px 0 26px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.85rem}
+footer b{color:#fff;font:700 1.2rem 'Source Serif 4',serif;display:block;margin-bottom:6px}footer em{color:var(--gold2);font-style:normal;font-weight:600}
+footer a{margin-left:16px;text-decoration:none}footer a:hover{color:#fff}
+
+/* dialogs */
+dialog{border:0;border-radius:20px;max-width:780px;width:calc(100% - 28px);max-height:90vh;padding:0;box-shadow:0 30px 90px rgba(10,42,59,.4);color:var(--ink);background:var(--card)}
+dialog::backdrop{background:rgba(10,42,59,.55)}
+dialog[open]{animation:pop .3s ease}@keyframes pop{from{opacity:0;transform:scale(.97)}}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:14px 18px 0;position:sticky;top:0;background:var(--card);z-index:2}
+.dh b{font:700 1.2rem 'Source Serif 4',serif}
+.x{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--sand);cursor:pointer;font-size:1.1rem}
+.cvp{display:grid;gap:16px;padding:14px 22px 26px;background:var(--sand)}.cvp img{width:100%;border:1px solid var(--line);border-radius:8px}
+.cit{padding:14px 24px 24px}.cit h4{font:500 .74rem 'JetBrains Mono',monospace;color:var(--gold);margin:12px 0 6px}
+.cit pre{white-space:pre-wrap;word-break:break-word;font:400 .8rem/1.7 'JetBrains Mono',monospace;background:var(--sand);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink)}
+.cit .btn{margin-top:10px;padding:9px 16px;font-size:.82rem}
+
+
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+
+@media(max-width:1000px){.hero .wrap,.ag,.gis,.cc,.chart,.tr,.rtop,.sbox,.cg{grid-template-columns:1fr}.rf{grid-template-columns:1fr 1fr}.ug{grid-template-columns:repeat(2,1fr)}.stats .wrap>div{grid-template-columns:1fr 1fr}.st:nth-child(2){border-right:0}.st:nth-child(-n+2){border-bottom:1px solid var(--line)}.pns{min-height:0}.hero .wrap{gap:34px}.pt{order:-1}}
+@media(max-width:760px){section{padding:64px 0}.brand small{display:none}.hero{padding:36px 0 76px}.rf,.chs,.ug,.cp{grid-template-columns:1fr}.rc,.sbox{padding:20px 16px}.gis{padding:22px 16px}.wf{grid-template-columns:1fr;gap:16px}.nd{display:flex;gap:14px;text-align:left;align-items:center}.nd .nc{margin:0;flex:none}.nd:not(:last-child)::before{display:none}.kp{grid-template-columns:1fr 1fr}.cv .im{height:200px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.rv,h1 .ch,.fade,.cp li{opacity:1;transform:none}}
+
+/* research theme additions */
+.sct{position:absolute;right:1%;bottom:36px;width:48%;max-width:580px;opacity:.6;pointer-events:none}
+.sct .ax{stroke:var(--ocean);stroke-opacity:.35;stroke-width:1;fill:none}
+.sct circle{fill:var(--ocean);opacity:0;animation:fi3 .6s forwards;animation-delay:calc(var(--k)*.05s + .6s)}@keyframes fi3{to{opacity:.5}}
+.sct .rg2{fill:none;stroke:var(--gold);stroke-width:2;stroke-dasharray:1;stroke-dashoffset:1;animation:dr 2.4s 2.4s forwards}
+.seis{position:absolute;left:0;bottom:14px;width:100%;height:44px;overflow:hidden;pointer-events:none;opacity:.6}
+.seis svg{display:block;width:200%;height:100%;animation:seis 26s linear infinite}.seis path{fill:none;stroke:var(--gold);stroke-width:1.4;vector-effect:non-scaling-stroke}
+@keyframes seis{to{transform:translateX(-50%)}}
+.fwg{display:grid;grid-template-columns:minmax(260px,340px) 1fr;gap:34px;align-items:start}
+.strat{padding:0;overflow:hidden}
+.sth{display:flex;justify-content:space-between;gap:10px;padding:10px 14px;background:var(--deep);color:#cfe3ea;font:500 .66rem 'JetBrains Mono',monospace}.sth em{font-style:normal;color:var(--gold2)}
+.strat svg{display:block;width:100%;height:auto;background:var(--card)}
+.bnd{cursor:pointer;outline:none;opacity:.8;transform-box:fill-box;transform-origin:50% 100%;transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .3s}
+.bnd.on{transform:translateX(8px);opacity:1}
+.bnd .ol{fill:none;stroke:#4d6572;stroke-width:.9;transition:stroke .3s,stroke-width .3s}.bnd.on .ol{stroke:var(--gold);stroke-width:2.4}
+.bnd:hover{opacity:1}
+.in .bnd{animation:dep .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--k)*.28s)}@keyframes dep{from{transform:scaleY(0);opacity:0}}
+.bnd text{pointer-events:none}.b1{font:600 10px 'JetBrains Mono',monospace;fill:#6d4d12}.b2{font:700 15px 'Source Serif 4',serif;fill:#0a2a3b}.b3{font:500 8.5px 'JetBrains Mono',monospace;fill:#6f8290}
+.phw{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/9;margin-bottom:14px;background:var(--sand)}
+.phw img{width:100%;height:100%;object-fit:cover;display:block}
+.pn.on .phw img{animation:kb 14s ease-in-out infinite alternate}@keyframes kb{to{transform:scale(1.09)}}
+.phw span{position:absolute;left:10px;bottom:10px;font:500 .64rem 'JetBrains Mono',monospace;background:rgba(10,42,59,.85);color:#fff;padding:3px 9px;border-radius:5px}
+.trn{display:grid;gap:18px}
+.dishes{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.dish{border:0;background:none;cursor:pointer;text-align:center;padding:4px 2px;color:var(--ink);font-family:inherit}
+.dish .dw{position:relative;display:block}.dish svg{display:block;width:100%;transition:transform .4s cubic-bezier(.2,.7,.2,1)}.dish.on svg,.dish:hover svg{transform:scale(1.08)}
+.dish .bgc{fill:var(--card);stroke:var(--line);stroke-width:2}
+.dish .rg{fill:none;stroke:var(--c);stroke-width:5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transform:rotate(-90deg);transform-origin:50px 50px}
+.in .dish .rg{animation:dr 1.4s cubic-bezier(.4,0,.2,1) forwards;animation-delay:calc(var(--k)*.15s)}
+.dish .orb2{fill:none;stroke:var(--c);stroke-width:1.2;stroke-dasharray:2 5;opacity:0;transform-origin:50px 50px;transition:opacity .3s}.dish.on .orb2{opacity:.9;animation:spin 14s linear infinite}
+.dish .di{position:absolute;inset:0;margin:auto;width:46%;height:46%;border-radius:50%;background:linear-gradient(135deg,var(--g1),var(--g2));color:#fff;display:grid;place-items:center;font-size:1.1rem;box-shadow:0 6px 16px rgba(10,42,59,.25)}
+.dish b{display:block;font:700 1rem 'Source Serif 4',serif;margin-top:6px}.dish small{font:500 .64rem 'JetBrains Mono',monospace;color:var(--mute)}
+@media(max-width:1000px){.fwg{grid-template-columns:1fr}.strat{max-width:360px;margin:auto}.sct{display:none}}
+@media(max-width:700px){.dishes{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top"><span>Anindo Paul Sourav</span><small>Graduate Research Assistant</small></a>
+  <div class="links" id="links">
+    <a href="#about">About</a><a href="#research">Research</a><a href="#gis">GIS</a><a href="#skills">Skills</a><a href="#fieldwork">Fieldwork</a><a href="#cv">CV &amp; Training</a><a href="#references">References</a><a class="cta" href="#contact">Contact</a>
+  </div>
+</div><div class="prog" id="prog"></div></nav>
+
+<header class="hero" id="top">
+  <div class="spot" id="spot"></div><svg class="sct" id="sct" viewBox="0 0 400 260" aria-hidden="true"></svg><div class="seis" aria-hidden="true"><svg id="seis" viewBox="0 0 2400 44" preserveAspectRatio="none"></svg></div>
+  <div class="wrap">
+    <div>
+      <div class="pill fade" style="animation-delay:.1s">University of Barishal · Open to collaboration</div>
+      <h1 id="name" aria-label="Anindo Paul Sourav"></h1>
+      <div class="role fade" style="animation-delay:.8s">Geospatial Researcher &amp; Environmental Analyst</div>
+      <div class="gra fade" style="animation-delay:.9s"><i class="fas fa-flask"></i><span><b>Graduate Research Assistant</b>, <a href="https://geochemical-research-bu.com/" target="_blank" rel="noopener noreferrer">Geochemical Research Laboratory</a>, University of Barishal</span></div>
+      <p class="lead fade" style="animation-delay:1s">I am a Geology and Mining graduate and geospatial researcher investigating shoreline change, coastal processes, river morphodynamics, and environmental dynamics across Bangladesh. My work combines satellite remote sensing, GIS, DSAS, spatial statistics, and Python-based analysis. I am currently pursuing my Master's thesis at the University of Barishal, with a focus on coastal and environmental research, and exploring funded MS research opportunities abroad.</p>
+      <div class="btns fade" style="animation-delay:1.1s">
+        <a class="btn p" href="#research"><i class="fas fa-book-open"></i>Published research</a>
+        <a class="btn" href="gis-analysis.html"><i class="fas fa-map-location-dot"></i>GIS in motion</a>
+        <a class="btn" href="#cv"><i class="fas fa-file-pdf"></i>Professional CV</a>
+      </div>
+      <div class="ids fade" style="animation-delay:1.2s">
+        <a href="mailto:anindo.glm@gmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="tel:+8801701026866" title="Phone" aria-label="Phone"><i class="fas fa-phone"></i></a>
+        <a href="https://www.linkedin.com/in/anindo046/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/anindo46" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://orcid.org/0009-0004-8371-6537" target="_blank" rel="noopener noreferrer" title="ORCID" aria-label="ORCID"><i class="fab fa-orcid"></i></a>
+        <a href="https://www.scopus.com/authid/detail.uri?authorId=60789254800" target="_blank" rel="noopener noreferrer" title="Scopus Author ID" aria-label="Scopus"><i class="fas fa-book-open"></i></a>
+      </div>
+    </div>
+    <div class="pt fade" style="animation-delay:.5s"><img src="https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/anindo.png.png" alt="Anindo Paul Sourav"></div>
+  </div>
+</header>
+
+<div class="stats"><div class="wrap"><div>
+  <div class="st"><b data-n="1">0</b><span>Published article</span></div>
+  <div class="st"><b data-n="10" id="gisN">0</b><span>GIS analyses</span></div>
+  <div class="st"><b data-n="4">0</b><span>Field visits</span></div>
+  <div class="st"><b>3.62</b><span>Bachelor's CGPA / 4.00</span></div>
+</div></div></div>
+
+<section id="about"><div class="wrap">
+  <div class="sh rv"><span class="kick">about</span><h2>Who I am and <em>what I do</em></h2></div>
+  <div class="ag">
+    <div class="ab rv">
+      <p>I am a Graduate Research Assistant at the <a href="https://geochemical-research-bu.com/" target="_blank" rel="noopener noreferrer">Geochemical Research Laboratory</a>, University of Barishal, and I am pursuing my Master's thesis research in the Department of Geology and Mining.</p>
+      <p>My work sits at the intersection of coastal geomorphology, remote sensing, and spatial modelling. I use multi-temporal satellite imagery, GIS, DSAS, spatial statistics, and machine-learning methods to examine shoreline change, erosion–accretion processes, river morphodynamics, mangrove dynamics, and coastal vulnerability.</p>
+      <p>I am the first author of a peer-reviewed article published in <a href="https://doi.org/10.1016/j.coastaleng.2026.105134" target="_blank" rel="noopener noreferrer">Coastal Engineering</a>, examining shoreline dynamics and multi-model prediction along Bhola Island, Bangladesh. My goal is to produce reliable, reproducible geospatial evidence that supports coastal management and climate adaptation.</p>
+      <p>Alongside my current academic work, I am exploring funded MS research opportunities abroad and seeking opportunities to contribute to collaborative research in coastal and environmental geoscience.</p>
+    </div>
+    <div class="facts rv">
+      <div class="card fact hl"><i class="fas fa-flask"></i><div><small>Current role</small><strong>Graduate Research Assistant</strong><small><a href="https://geochemical-research-bu.com/" target="_blank" rel="noopener noreferrer">Geochemical Research Laboratory</a>, University of Barishal</small></div></div>
+      <div class="card fact"><i class="fas fa-microscope"></i><div><small>Academic status</small><strong>Master's thesis research</strong><small>Dept. of Geology &amp; Mining, University of Barishal</small></div></div>
+      <div class="card fact"><i class="fas fa-graduation-cap"></i><div><small>Bachelor's result</small><strong>3.62 / 4.00</strong><small>Geology &amp; Mining, University of Barishal</small></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="research" class="fo"><div class="wrap">
+  <div class="sh rv"><span class="kick">published research</span><h2>Bhola Island is losing its coast. <em>Watch it move.</em></h2></div>
+  <article class="card rc plate rv">
+    <div class="rtop">
+      <figure class="mapf">
+        <div class="mf-h"><span>shoreline shift · forecast epochs</span><div class="eps" id="eps"><span data-y="2026">2026</span><span data-y="2030">2030</span><span data-y="2040">2040</span><span data-y="2050">2050</span></div></div>
+        <div class="mf-b">
+          <svg id="mapf" viewBox="0 0 460 360" role="img" aria-label="Schematic of the shoreline moving landward across the 2026 to 2050 forecast epochs">
+            <defs><linearGradient id="seag" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8fd0d8"/><stop offset="1" stop-color="#cdeaee"/></linearGradient><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#b6893c" stroke-opacity=".18"/></pattern></defs>
+            <rect width="460" height="360" fill="#f3ecda"/><rect width="460" height="360" fill="url(#hatch)"/>
+            <path id="sea" fill="url(#seag)"/><g id="gh"></g><g id="tt"></g><path id="shore"/>
+            <text x="16" y="22">SEA</text><text x="444" y="22" text-anchor="end">LAND</text><text x="444" y="350" text-anchor="end">landward retreat →</text>
+          </svg>
+          <div class="yr"><small>forecast epoch</small><b id="yr">2026</b></div>
+        </div>
+        <figcaption>Schematic of landward shoreline shift across the 2026–2050 forecast epochs. Not to scale.</figcaption>
+      </figure>
+      <div class="rinfo">
+        <div class="rt"><a class="pg" href="research.html" aria-label="Read the full publication entry"><img loading="lazy" src="https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/A.P%20Sourav%20et%20al-images-0.jpg" alt="First page of the Coastal Engineering publication"></a>
+          <div><div class="jr">Published · Coastal Engineering · Elsevier · Q1</div><h3>Spatiotemporal shoreline dynamics and multi-model prediction using DSAS and machine learning along the Bhola island coast, Bangladesh</h3></div></div>
+        <p class="au"><b>Anindo Paul Sourav</b>, Mahfuj Ahmed, Md Manjurul Islam, Mahbubul Alam, Ummya Ayman Satil, Arabe Khan, Irteja Hasan, Nafisa Nawal Mimmi, and Dhiman Kumer Roy.</p>
+        <div class="kp">
+          <div><b data-t="2244" data-d="0">2,244</b><span>transects across seven shoreline segments</span></div>
+          <div><b data-t="33.73" data-d="2" data-p="≈" data-u=" m/yr">≈33.73 m/yr</b><span>average long-term shoreline loss</span></div>
+          <div><b data-t="33.49" data-d="2" data-p="≈" data-u=" m">≈33.49 m</b><span>RMSE of Random Forest, the strongest model</span></div>
+          <div><b>2026–2050</b><span>forecast epochs: 2026, 2030, 2040, 2050</span></div>
+        </div>
+        <div class="btns"><a class="btn p" href="research.html"><i class="fas fa-book-open"></i>Click here to read</a><button class="btn g" type="button" data-d="cite"><i class="fas fa-quote-left"></i>Click here to cite</button></div>
+      </div>
+    </div>
+    <div class="wf">
+      <div class="nd" style="--i:0"><div class="nc"><i class="fas fa-satellite"></i></div><div><b>Landsat imagery</b><small>Multi-temporal satellite data</small></div></div>
+      <div class="nd" style="--i:1"><div class="nc"><i class="fas fa-water"></i></div><div><b>MNDWI shorelines</b><small>Water-index-based extraction</small></div></div>
+      <div class="nd" style="--i:2"><div class="nc"><i class="fas fa-ruler-combined"></i></div><div><b>DSAS analysis</b><small>2,244 transects, seven segments</small></div></div>
+      <div class="nd" style="--i:3"><div class="nc"><i class="fas fa-brain"></i></div><div><b>Machine learning</b><small>Multiple models; Random Forest best</small></div></div>
+      <div class="nd" style="--i:4"><div class="nc"><i class="fas fa-chart-line"></i></div><div><b>Forecasts</b><small>2026, 2030, 2040 and 2050</small></div></div>
+    </div>
+    <details class="abs"><summary>Read the abstract</summary><p>This study examines long-term shoreline dynamics along the Bhola Island coast of Bangladesh, assessing erosion and accretion patterns and forecasting shoreline positions for 2026, 2030, 2040, and 2050. Landsat imagery, MNDWI-based shoreline extraction, DSAS analysis, and multiple machine-learning models were integrated to build a rigorous picture of coastal change. Across 2,244 transects in seven shoreline segments, the coast showed an average long-term loss of approximately 33.73 m/year. Random Forest produced the strongest reported prediction performance, with an RMSE of approximately 33.49 m.</p></details>
+    <div class="rfoot"><p class="meta"><b>Coastal Engineering — Elsevier</b> · 2026 · Volume 212 · Article 105134 · Q1 journal · 2026 Impact Factor 5.6<br>DOI: 10.1016/j.coastaleng.2026.105134</p></div>
+  </article>
+
+  <div class="up">
+    <div class="rv"><span class="kick">upcoming research</span><h3>Directions I am developing next</h3></div>
+    <div class="ug">
+      <div class="card uc tilt rv"><i class="fas fa-route"></i><b>River morphodynamics</b><small>Channel and planform change over decades</small></div>
+      <div class="card uc tilt rv"><i class="fas fa-layer-group"></i><b>Coastal sediment dynamics</b><small>Sediment processes behind erosion and accretion</small></div>
+      <div class="card uc tilt rv"><i class="fas fa-chart-line"></i><b>Shoreline response regimes</b><small>DSAS versus machine-learning forecasting on the Char Sharat–Patenga coast, 1990–2025</small></div>
+      <div class="card uc tilt rv"><i class="fas fa-tree"></i><b>Mangrove dynamics &amp; coastal vulnerability</b><small>Spatial change and risk indices</small></div>
+      <div class="card uc tilt rv"><i class="fas fa-city"></i><b>LULC, LST &amp; urban heat</b><small>Land-cover change and surface temperature</small></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="gis"><div class="wrap">
+  <div class="gis rv" id="gisbox">
+    <div>
+      <div class="num"><span id="gisBig">10+</span> <small>GIS projects</small></div>
+      <h2>GIS &amp; spatial analysis, <em style="color:var(--gold2)">in motion</em></h2>
+      <p class="hook">How are coastlines changing — and what can spatial data reveal?</p>
+      <p>Explore my work on shoreline change, coastal erosion and accretion, coastal dynamics, and shoreline forecasting — using satellite time series, DSAS, GIS, and spatial modelling. You can also browse wider environmental and hazard-mapping studies.</p>
+      <div class="chips"><span>Shoreline change</span><span>DSAS &amp; time series</span><span>Coastal dynamics</span><span>Hazard mapping</span></div>
+      <a class="btn" href="gis-analysis.html"><i class="fas fa-map-location-dot"></i>Explore all GIS analyses</a>
+      <a class="th" href="gis-analysis.html"><img loading="lazy" src="https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/gis-analysis-collage.jpg" alt="Collage of GIS project maps"><span>open the collection →</span></a>
+    </div>
+    <div><svg class="stk" id="gstk" viewBox="0 0 560 430" role="img" aria-label="Five stacked GIS layers: spatial visualization, flood hazard mapping, watershed analysis, terrain and DEM, land-use analysis"></svg><div class="gread" id="gread">Hover a layer or label to inspect it.</div></div>
+  </div>
+</div></section>
+
+<section id="skills" class="fo"><div class="wrap">
+  <div class="sh rv"><span class="kick">skills &amp; expertise</span><h2>Research methods and <em>technical expertise</em></h2><p>Pick a domain. Teal dots are capabilities, gold dots are the software behind them.</p></div>
+  <div class="card sbox plate rv" id="skc">
+    <div><svg class="cs" id="cst" viewBox="0 0 480 450" role="img" aria-label="Interactive map of four research domains with capabilities and tools"></svg><div class="lgd"><span><i style="background:#35a7ad"></i>capability</span><span><i style="background:#d6ae66"></i>software &amp; tool</span></div></div>
+    <div id="skp">
+      <div class="pnx on" data-l1="GIS &amp;" data-l2="Earth Obs." data-ic="&#xf7bf;" data-c="#0f6f86" style="--c:#0f6f86"><div class="ic"><i class="fas fa-satellite"></i></div><h3>GIS &amp; Earth Observation</h3><p>Processing and interpretation of satellite-derived information for multi-temporal environmental assessment and spatial decision support.</p><div class="rdb">▸ hover a dot to inspect</div><ol class="cp"><li style="--k:1">Satellite image processing and preprocessing</li><li style="--k:2">Multi-temporal change detection</li><li style="--k:3">Spectral indices: MNDWI, NDVI and NDWI</li><li style="--k:4">LULC mapping and spatial analysis</li><li style="--k:5">Terrain data interpretation and cartography</li><li style="--k:6">Geospatial data management and visualization</li></ol><div class="tk"><small>earth observation</small><span>Google Earth Engine</span><span>Landsat</span></div></div>
+      <div class="pnx" data-l1="Coastal &amp;" data-l2="Environment" data-ic="&#xf773;" data-c="#35a7ad" style="--c:#35a7ad"><div class="ic"><i class="fas fa-water"></i></div><h3>Coastal &amp; Environmental Assessment</h3><p>Quantification of coastal and fluvial change, environmental vulnerability, and the spatial patterns of geomorphic processes.</p><div class="rdb">▸ hover a dot to inspect</div><ol class="cp"><li style="--k:1">Shoreline extraction and DSAS statistics</li><li style="--k:2">NSM, EPR, LRR and SCE interpretation</li><li style="--k:3">Erosion–accretion and hotspot assessment</li><li style="--k:4">Coastal Vulnerability and Risk Indices</li><li style="--k:5">River and mangrove morphodynamics</li><li style="--k:6">LST, UHI and environmental monitoring</li></ol><div class="tk"><small>gis &amp; shoreline analysis</small><span>ArcGIS Pro</span><span>ArcMap</span><span>QGIS</span><span>DSAS</span></div></div>
+      <div class="pnx" data-l1="Statistics &amp;" data-l2="Modelling" data-ic="&#xf201;" data-c="#b6893c" style="--c:#b6893c"><div class="ic"><i class="fas fa-chart-line"></i></div><h3>Statistical Analysis &amp; Predictive Modelling</h3><p>Data-driven analysis and predictive workflows for interpreting environmental patterns and evaluating future change.</p><div class="rdb">▸ hover a dot to inspect</div><ol class="cp"><li style="--k:1">Python-based data processing and analysis</li><li style="--k:2">Spatial statistics and correlation analysis</li><li style="--k:3">Random Forest, XGBoost and LightGBM</li><li style="--k:4">Support Vector Regression (SVR)</li><li style="--k:5">LSTM and GRU time-series modelling</li><li style="--k:6">Model validation and performance evaluation</li></ol><div class="tk"><small>programming &amp; modelling</small><span>Python</span><span>Google Colab</span><span>Machine Learning</span></div></div>
+      <div class="pnx" data-l1="Research &amp;" data-l2="Communication" data-ic="&#xf15c;" data-c="#5b7c8d" style="--c:#5b7c8d"><div class="ic"><i class="fas fa-file-lines"></i></div><h3>Scientific Research &amp; Communication</h3><p>Preparation and communication of research outputs through structured analysis, technical documentation, and scientific visualization.</p><div class="rdb">▸ hover a dot to inspect</div><ol class="cp"><li style="--k:1">Literature review and research synthesis</li><li style="--k:2">Research data organization and interpretation</li><li style="--k:3">Scientific manuscript preparation</li><li style="--k:4">Technical reporting and presentation</li><li style="--k:5">Statistical tables and publication figures</li><li style="--k:6">Research communication and collaboration</li></ol><div class="tk"><small>statistics &amp; reporting</small><span>STATA</span><span>Microsoft Excel</span><span>Word</span><span>PowerPoint</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="fieldwork"><div class="wrap">
+  <div class="sh rv"><span class="kick">fieldwork &amp; reports</span><h2>Learning from <em>the field</em></h2><p>Hands-on geological and environmental fieldwork across Bangladesh — from the Chittagong Hill Tracts to the world's longest natural sea beach.</p></div>
+  <div class="fwg rv" id="fwc">
+    <div class="card strat plate"><div class="sth"><span>stratigraphic log · field campaigns</span><em>oldest at base</em></div><svg id="strat" viewBox="0 0 320 444" role="img" aria-label="Stratigraphic log of four field visits, oldest at the base"></svg></div>
+    <div class="pns" id="fwp">
+      <div class="pn on" data-a="1st year" data-b="Sitakunda" data-p="ss" style="--c:#0f6f86"><div class="phw"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1000&q=80" alt="Sitakunda fieldwork landscape"><span>field photo · Sitakunda</span></div><span class="bd">first year · introductory field study</span><div class="fc"><span>field geology</span><span>lithology</span><span>fold-belt geology</span><span>data recording</span></div><h3>Sitakunda, Chittagong — Introductory Geological Fieldwork</h3><p>The first-year fieldwork introduced practical geological investigation at Sitakunda in the Chittagong coastal hill region, building foundational skills in field geology, observation, and data recording. The team observed exposed sedimentary formations, practiced identifying basic lithological units, used compass-clinometers, and studied the regional geology of the Chittagong–Tripura Fold Belt.</p></div>
+      <div class="pn" data-a="2nd year" data-b="Kaptai" data-p="sh" style="--c:#35a7ad"><div class="phw"><img loading="lazy" src="https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/IMG-20240316-WA0034.jpg" alt="Kaptai fieldwork team at Rangamati"><span>field photo · Kaptai</span></div><span class="bd">second year · 6 days · 8–13 february 2024</span><div class="fc"><span>structural geology</span><span>stratigraphy</span><span>sedimentology</span><span>geomorphology</span></div><h3>Kaptai, Rangamati — Geological Field Investigation</h3><p>Conducted a six-day field investigation of the Sitapahar Anticline, focusing on structural geology, stratigraphy, sedimentology, and geomorphology. On site, I measured strike, dip, and bedding attitudes; documented folds, thrust and reverse-dextral faults, joints, and sedimentary structures; collected rock samples; recorded GPS locations; and plotted data on base maps.</p><p>The investigation identified an asymmetrical open Sitapahar Anticline, major thrust and reverse-dextral fault systems, four major rock units, and a stratigraphic succession correlated with five formations from the Bhuban to Dupi Tila units.</p><a class="btn p" href="https://doi.org/10.13140/RG.2.2.27373.29922" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-lines"></i>View fieldwork report · DOI 10.13140/RG.2.2.27373.29922</a></div>
+      <div class="pn" data-a="3rd year" data-b="Cox's Bazar" data-p="si" style="--c:#b6893c"><div class="phw"><img loading="lazy" src="https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/PXL_20250225_035819528%7E3.jpg" alt="Cox's Bazar coastal fieldwork"><span>field photo · Cox's Bazar</span></div><span class="bd">third year · 4 days · 25–28 february 2025</span><div class="fc"><span>structural geology</span><span>stratigraphy</span><span>sedimentology</span><span>geomorphology</span><span>hydrogeology</span></div><h3>Cox's Bazar — Coastal &amp; Geological Fieldwork</h3><p>Conducted a four-day multidisciplinary investigation across the Inani Anticline and surrounding coastal belt, covering structural geology, stratigraphy, sedimentology, geomorphology, and hydrogeology. I measured bedding attitudes, identified folds, faults, joints and sedimentary structures, and collected rock, beach-sand, and groundwater samples.</p><p>The work established the NNW–SSE-trending Inani Anticline, documented tectonic deformation and tidal–fluvial depositional signatures, and gave practical insight into coastal aquifer systems and associated environmental hazards.</p><a class="btn p" href="https://doi.org/10.13140/RG.2.2.26636.78729" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-lines"></i>View fieldwork report · DOI 10.13140/RG.2.2.26636.78729</a></div>
+      <div class="pn" data-a="4th year" data-b="Jaintiapur" data-p="ls" style="--c:#5b7c8d"><div class="phw"><img loading="lazy" src="https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/PXL_20251204_060619226.jpg" alt="Geological fieldwork at Jaintiapur, Sylhet"><span>field photo · Jaintiapur</span></div><span class="bd">fourth year · 3-day geological field study</span><div class="fc"><span>lithology</span><span>stratigraphy</span><span>structural features</span><span>geomorphology</span></div><h3>Jaintiapur, Sylhet — Geological Field Investigation</h3><p>Conducted a systematic investigation in Jaintiapur and adjoining areas of northeastern Sylhet to document lithological units, sedimentary structures, stratigraphic relationships, structural features, and geomorphology, interpreting the depositional history and the regional influence of the Dauki Fault System and the Sylhet Trough.</p><p>The succession includes fossiliferous Sylhet Limestone, shale, sandstone, and clay-rich units, indicating change from shallow-marine carbonate deposition to transitional marine–deltaic and fluvial/floodplain environments.</p><a class="btn p" href="https://doi.org/10.13140/RG.2.2.15374.73286" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-lines"></i>View fieldwork report · DOI 10.13140/RG.2.2.15374.73286</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="cv" class="fo"><div class="wrap">
+  <div class="sh rv"><span class="kick">cv &amp; training</span><h2>Curriculum vitae and <em>training</em></h2><p>A concise two-page CV, plus selected technical training, GIS learning, and academic or environmental engagement.</p></div>
+  <div class="cc">
+    <article class="card cv tilt rv" role="button" tabindex="0" aria-label="Open the two-page professional CV" data-d="cvm">
+      <div class="im"><img loading="lazy" src="https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/image/Anindo_Paul_Sourav_CV-1.png" alt="Preview of the professional CV, page one"></div>
+      <div class="b"><h3>Curriculum Vitae</h3><p>A concise, two-page overview of my academic background, research experience, technical capabilities, and professional activities — academic training, research interests, publication, field experience, technical skills, and selected credentials.</p><div class="fl"><span>Geology &amp; Mining</span><span>CGPA 3.62 / 4.00</span><span>Master's thesis research</span></div><span class="btn p">View professional CV <i class="fas fa-expand"></i></span></div>
+    </article>
+    <div class="tn rv"><h3 class="t"><small>credentials &amp; achievements</small>Training and recognition</h3>
+      <div class="trn" id="trc">
+        <div class="dishes" id="dsh"></div>
+        <div class="pns" id="trp">
+          <div class="pn on" data-a="Python" data-m="80 h" data-f="#0a2a3b" data-f2="#1d5f7a" style="--c:#0a2a3b"><div class="ic"><i class="fab fa-python"></i></div><h3>Data Science with Python</h3><small class="o">Dept. of CSE, University of Barishal · EDGE / BCC / ICT Division</small><p>80-hour training covering Python for data science — data manipulation, visualization, and applied machine learning.</p></div>
+          <div class="pn" data-a="ESRI" data-m="Web" data-f="#0f6f86" data-f2="#2aa0aa" style="--c:#0f6f86"><div class="ic"><i class="fas fa-map-location-dot"></i></div><h3>Getting Started with Spatial Analysis</h3><small class="o">ESRI Web Course</small><p>Spatial relationships, pattern detection, hot spot analysis, and GIS workflows using ArcGIS tools.</p></div>
+          <div class="pn" data-a="STATA" data-m="2 mo" data-f="#2a97a3" data-f2="#5fc3c6" style="--c:#2a97a3"><div class="ic"><i class="fas fa-chart-bar"></i></div><h3>Basic Data Analysis on STATA</h3><small class="o">Bangladesh Research Society (BDRS) · 2024–2025</small><p>Two-month course on data manipulation, regression, and statistical modeling using STATA.</p></div>
+          <div class="pn" data-a="Olympiad" data-m="Top 50" data-f="#98702a" data-f2="#d6ae66" style="--c:#b6893c"><div class="ic"><i class="fas fa-leaf"></i></div><h3>Green Energy Olympiad 2025 — Pioneer Round</h3><small class="o">CLEAN &amp; Bangladesh Working Group on Ecology and Development · Dhaka, April 19, 2025</small><p>Ranked top 50 across Bangladesh for environmental and energy awareness.</p></div>
+          <div class="pn" data-a="Youth Conf." data-m="2025" data-f="#47677a" data-f2="#86a5b6" style="--c:#5b7c8d"><div class="ic"><i class="fas fa-globe-americas"></i></div><h3>International Youth Conference 2025</h3><small class="o">11th Edition · Hybrid — Los Angeles, USA · May 1–4, 2025</small><p>Participated virtually under "Youth Shaping Global Development" alongside world youth leaders.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="references"><div class="wrap">
+  <div class="sh rv"><span class="kick">academic references</span><h2>Academic <em>references</em></h2><p>Academic references for research and graduate-study enquiries.</p></div>
+  <div class="rf">
+    <article class="card r tilt rv"><small>university of barishal</small><h3>Dr. Dhiman Kumer Roy</h3><div class="ro">Professor</div><div class="dp">Department of Geology &amp; Mining<br>University of Barishal, Bangladesh</div><div class="ct"><a href="tel:+8801779246902"><i class="fas fa-phone"></i>+8801779246902</a><a href="mailto:dhimans14@yahoo.com"><i class="fas fa-envelope"></i>dhimans14@yahoo.com</a></div><div class="pr"><a href="https://bu.ac.bd/department/GLM/profile/NDU=" target="_blank" rel="noopener noreferrer">Faculty profile</a><a href="https://scholar.google.com/citations?hl=en&user=-AJcLOkAAAAJ&view_op=list_works&authuser=1&sortby=pubdate" target="_blank" rel="noopener noreferrer">Google Scholar</a></div></article>
+    <article class="card r tilt rv"><small>university of barishal</small><h3>Sukhen Goswami</h3><div class="ro">Associate Professor</div><div class="dp">Department of Geology &amp; Mining<br>University of Barishal, Bangladesh</div><div class="ct"><a href="tel:+8801744555917"><i class="fas fa-phone"></i>+8801744555917</a><a href="mailto:sgoswami@bu.ac.bd"><i class="fas fa-envelope"></i>sgoswami@bu.ac.bd</a></div><div class="pr"><a href="https://bu.ac.bd/department/GLM/profile/NDc=" target="_blank" rel="noopener noreferrer">Faculty profile</a><a href="https://scholar.google.com/citations?user=kqtHAPMAAAAJ&hl=en&authuser=1&oi=ao" target="_blank" rel="noopener noreferrer">Google Scholar</a></div></article>
+    <article class="card r tilt rv"><small>khulna university</small><h3>Ripon Kumar Paul</h3><div class="ro">Assistant Professor</div><div class="dp">Human Resource Management Discipline<br>Khulna University, Bangladesh</div><div class="ct"><a href="tel:+8801912380403"><i class="fas fa-phone"></i>+8801912380403</a><a href="mailto:ripon.paul@hrm.ku.ac.bd"><i class="fas fa-envelope"></i>ripon.paul@hrm.ku.ac.bd</a></div><div class="pr"><a href="https://ku.ac.bd/discipline/hrm/faculty/rkpaul416" target="_blank" rel="noopener noreferrer">Faculty profile</a><a href="https://scholar.google.com/citations?user=xcduIQMAAAAJ&hl=en&authuser=1&oi=ao" target="_blank" rel="noopener noreferrer">Google Scholar</a></div></article>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="cg">
+    <div>
+      <div class="sh rv"><span class="kick">contact</span><h2>Let's <em>connect</em></h2><p>I'm always excited to connect with fellow researchers, academics, and anyone passionate about geospatial science, environmental monitoring, or coastal studies. Whether you have a collaboration idea or just want to say hello — reach out.</p></div>
+      <div class="chs rv">
+        <a href="mailto:anindo.glm@gmail.com"><i class="fas fa-envelope"></i><div><small>email</small><strong>anindo.glm@gmail.com</strong></div></a>
+        <a href="tel:+8801701026866"><i class="fas fa-phone"></i><div><small>phone</small><strong>+880 1701-026866</strong></div></a>
+        <a href="https://www.linkedin.com/in/anindo046/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i><div><small>linkedin</small><strong>linkedin.com/in/anindo046</strong></div></a>
+        <a href="https://github.com/anindo46" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i><div><small>github</small><strong>github.com/anindo46</strong></div></a>
+        <a href="https://orcid.org/0009-0004-8371-6537" target="_blank" rel="noopener noreferrer"><i class="fab fa-orcid"></i><div><small>orcid</small><strong>0009-0004-8371-6537</strong></div></a>
+        <a href="https://www.scopus.com/authid/detail.uri?authorId=60789254800" target="_blank" rel="noopener noreferrer"><i class="fas fa-book-open"></i><div><small>scopus author id</small><strong>60789254800</strong></div></a>
+        <div><i class="fas fa-location-dot"></i><div><small>location</small><strong>Barishal, Bangladesh</strong></div></div>
+      </div>
+    </div>
+    <div class="globe rv"><svg id="glb" viewBox="0 0 360 360" role="img" aria-label="Rotating globe graticule locked on Barishal, Bangladesh">
+      <circle class="gr" cx="180" cy="180" r="150"/>
+      <g id="pars"></g><g id="mers"></g>
+      <circle class="ring2" cx="180" cy="180" r="166" fill="none"/>
+      <line class="cx" x1="180" y1="14" x2="180" y2="346"/><line class="cx" x1="14" y1="180" x2="346" y2="180"/>
+      <circle class="ping" cx="180" cy="180" r="10"/><circle class="ping b" cx="180" cy="180" r="10"/><circle class="pin" cx="180" cy="180" r="6"/>
+      <text x="196" y="170">Barishal</text><text class="sub" x="196" y="184">Bangladesh</text>
+    </svg></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div><b>Anindo Paul Sourav</b><em>Graduate Research Assistant</em> · Geochemical Research Laboratory, University of Barishal. Geology and Mining graduate and Master's thesis researcher.<br>© 2026 Anindo Paul Sourav. All rights reserved.</div>
+  <div><a href="mailto:anindo.glm@gmail.com">Email</a><a href="https://github.com/anindo46" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/anindo046/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://orcid.org/0009-0004-8371-6537" target="_blank" rel="noopener noreferrer">ORCID</a><a href="#top">Back to top</a></div>
+</div></footer>
+
+<dialog id="cvm"><div class="dh"><b>Professional CV</b><button class="x" aria-label="Close">&times;</button></div><div class="cvp"><img src="https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/image/Anindo_Paul_Sourav_CV-1.png" alt="Professional CV, page 1"><img loading="lazy" src="https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/image/Anindo_Paul_Sourav_CV-2.png" alt="Professional CV, page 2"></div></dialog>
+<dialog id="cite"><div class="dh"><b>Cite this article</b><button class="x" aria-label="Close">&times;</button></div><div class="cit">
+  <h4>apa</h4><pre id="apa">Sourav, A. P., Ahmed, M., Islam, M. M., Alam, M., Satil, U. A., Khan, A., Hasan, I., Mimmi, N. N., &amp; Roy, D. K. (2026). Spatiotemporal shoreline dynamics and multi-model prediction using DSAS and machine learning along the Bhola island coast, Bangladesh. Coastal Engineering, 212, 105134. https://doi.org/10.1016/j.coastaleng.2026.105134</pre>
+  <button class="btn" type="button" data-copy="apa"><i class="fas fa-copy"></i>Copy APA</button>
+  <h4>bibtex</h4><pre id="bib">@article{sourav2026shoreline,
+  author  = {Sourav, Anindo Paul and Ahmed, Mahfuj and Islam, Md Manjurul and Alam, Mahbubul and Satil, Ummya Ayman and Khan, Arabe and Hasan, Irteja and Mimmi, Nafisa Nawal and Roy, Dhiman Kumer},
+  title   = {Spatiotemporal shoreline dynamics and multi-model prediction using DSAS and machine learning along the Bhola island coast, Bangladesh},
+  journal = {Coastal Engineering},
+  volume  = {212},
+  pages   = {105134},
+  year    = {2026},
+  doi     = {10.1016/j.coastaleng.2026.105134}
+}</pre>
+  <button class="btn" type="button" data-copy="bib"><i class="fas fa-copy"></i>Copy BibTeX</button>
+</div></dialog>
+
+<script>
+var RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 /* name */
-[...'Anindo Paul Sourav'].forEach(function(c,i){var s=document.createElement('span');s.setAttribute('aria-hidden','true');s.textContent=c===' '?'\u00a0':c;s.style.animationDelay=(.15+i*.04)+'s';$('nm').appendChild(s)});
-/* counters */
-function num(x,T,d,sfx){var s=null;(function f(t){if(!s)s=t;var k=Math.min(1,(t-s)/1600),v=T*(1-Math.pow(1-k,3));x.textContent=v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})+(k==1?sfx||'':'');if(k<1)requestAnimationFrame(f)})(0)}
-function buildRings(){var R=[['ArcGIS / QGIS',90,'#0a7c99'],['DSAS',92,'#d98a2b'],['Python',86,'#1fb0bf'],['Earth Engine',80,'#065c73'],['Machine learning',84,'#d98a2b'],['STATA',72,'#0a7c99']];$('rgs').innerHTML=R.map(function(r){return'<div class="ring" style="--c:'+r[2]+'"><svg viewBox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="34"/><circle class="fg" data-v="'+r[1]+'" cx="50" cy="50" r="34"/><text x="50" y="57">0</text></svg>'+r[0]+'</div>'}).join('')}
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;t.classList.add('in');io.unobserve(t);
- t.querySelectorAll('[data-t]').forEach(function(x){num(x,+x.dataset.t,+x.dataset.d)});
- if(t.id==='tm')typeCode();if(t.classList.contains('fig'))play();
- if(t.id==='rn')t.querySelectorAll('.fg').forEach(function(c,i){setTimeout(function(){var v=+c.dataset.v;c.style.strokeDashoffset=213.6*(1-v/100);num(c.nextElementSibling,v,0,'%')},i*180)})})},{threshold:.2});
-buildRings();document.querySelectorAll('.rv,.flow').forEach(function(e){io.observe(e)});
-document.querySelectorAll('[data-n]').forEach(function(x){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){num(x,+x.dataset.n,0,'+');o.disconnect()}}).observe(x)});
+(function(){var n=document.getElementById('name');[..."Anindo Paul Sourav"].forEach(function(c,i){var s=document.createElement('span');s.className='ch';s.setAttribute('aria-hidden','true');s.textContent=c===' '?'\u00a0':c;s.style.animationDelay=(.2+i*.04)+'s';n.appendChild(s)})})();
+/* dialogs + copy */
+document.querySelectorAll('[data-d]').forEach(function(b){function o(){document.getElementById(b.dataset.d).showModal()}b.addEventListener('click',o);b.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&b.getAttribute('role')==='button'){e.preventDefault();o()}})});
+document.querySelectorAll('dialog').forEach(function(d){d.addEventListener('click',function(e){if(e.target===d||e.target.closest('.x'))d.close()})});
+document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.dataset.copy).textContent,l=b.innerHTML;function ok(){b.innerHTML='<i class="fas fa-check"></i>Copied';setTimeout(function(){b.innerHTML=l},1600)}
+if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,ok);else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok()}})});
+/* reveal + counters */
+function cf(el){var T=+el.dataset.t,d=+el.dataset.d,p=el.dataset.p||'',u=el.dataset.u||'',st=null;function s(ts){if(!st)st=ts;var k=Math.min(1,(ts-st)/1600),v=T*(1-Math.pow(1-k,3));el.textContent=p+v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})+u;if(k<1)requestAnimationFrame(s)}requestAnimationFrame(s)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add('in');io.unobserve(t);if(t.id==='gisbox')document.getElementById('gstk').classList.add('sp');t.querySelectorAll('[data-t]').forEach(cf)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%4)*60+'ms';io.observe(el)});
+function count(el){var t=+el.dataset.n,c=0;(function s(){c+=Math.max(1,Math.round(t/24));if(c>=t){el.textContent=t+'+';return}el.textContent=c;requestAnimationFrame(s)})()}
+var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){count(e.target);co.unobserve(e.target)}})},{threshold:.6});
+document.querySelectorAll('[data-n]').forEach(function(el){co.observe(el)});
 /* scroll */
-var as=[].slice.call(document.querySelectorAll('#lk a')),tk=0;
-function sc(){tk=0;var h=document.documentElement.scrollHeight-innerHeight;$('pg').style.transform='scaleX('+(h>0?scrollY/h:0)+')';var c=-1;as.forEach(function(a,i){var s=document.querySelector(a.hash);if(s&&s.getBoundingClientRect().top<140)c=i});as.forEach(function(a,i){a.classList.toggle('on',i===c)})}
-addEventListener('scroll',function(){if(!tk){tk=1;requestAnimationFrame(sc)}},{passive:true});sc();
-/* shoreline figure */
-var Y=[];for(var i=0;i<=16;i++)Y.push(i*21.25),H=340;
-function bx(y){return 330+26*Math.sin(y/46)+11*Math.sin(y/15)}
-function fx(y){return .62+.38*Math.sin(y/60+1.2)}
-function X(y,p){return bx(y)-p*118*fx(y)}
-function pth(p){return Y.map(function(y,i){return(i?'L':'M')+X(y,p).toFixed(1)+' '+y.toFixed(1)}).join('')}
-function area(p){return pth(p)+'L0 340L0 0Z'}
-[0,.167,.583,1].forEach(function(p){el('path',{d:pth(p)},$('gh'))});
-$('los').setAttribute('d',pth(0)+Y.slice().reverse().map(function(y){return'L'+X(y,1).toFixed(1)+' '+y.toFixed(1)}).join('')+'Z');
-var tl=[];[40,95,150,205,260,310].forEach(function(y){var g=el('g',{},$('tr'));el('line',{x1:bx(y)-135,x2:bx(y)+35,y1:y,y2:y,stroke:'#065c73','stroke-opacity':.4,'stroke-dasharray':'3 3'},g);tl.push([el('circle',{r:4.5,fill:'#d98a2b',stroke:'#fff','stroke-width':1.5,cy:y},g),y])});
-var P=0,run=false,t0=0,rg=$('rg'),pb=$('pb'),bi=[].slice.call(document.querySelectorAll('#bars div')),BP=[0,.167,.583,1];
-function draw(p){P=p;$('sh').setAttribute('d',pth(p));$('land').setAttribute('d',area(p));
- tl.forEach(function(a){a[0].setAttribute('cx',X(a[1],p).toFixed(1))});
- $('yr').textContent=Math.round(2026+p*24);var m=Math.round(p*24*33.73);$('rt').textContent='≈ '+m.toLocaleString('en-US')+' m retreat';rg.value=Math.round(p*1000);
- bi.forEach(function(d,k){var v=Math.round(BP[k]*24*33.73),on=p>=BP[k]-.002;d.firstChild.style.height=(on?v/810*84:0)+'px';d.querySelector('b').textContent=on?v.toLocaleString('en-US')+' m':'–'});
- document.querySelectorAll('#yc button').forEach(function(b){b.classList.toggle('on',Math.abs(+b.dataset.p-p*1000)<14)})}
-bi.forEach(function(d){d.firstChild.style.transition='height .6s cubic-bezier(.2,.8,.2,1)'});
-function step(t){if(!run)return;if(!t0)t0=t-P*9000;var p=Math.min(1,(t-t0)/9000);draw(p);if(p<1)requestAnimationFrame(step);else{run=false;pb.textContent='↻'}}
-function play(){if(RM||run)return;if(P>=1)P=0;run=true;t0=0;pb.textContent='❚❚';requestAnimationFrame(step)}
-function stop(){run=false;pb.textContent='▶'}
-pb.onclick=function(){run?stop():play()};rg.oninput=function(){stop();draw(rg.value/1000)};
-document.querySelectorAll('#yc button').forEach(function(b){b.onclick=function(){stop();draw(+b.dataset.p/1000)}});draw(0);
+var prog=document.getElementById('prog'),as=[].slice.call(document.querySelectorAll('#links a[href^="#"]')),secs=as.map(function(a){return document.querySelector(a.getAttribute('href'))}),tick=false;
+function onScroll(){tick=false;var h=document.documentElement.scrollHeight-innerHeight;prog.style.transform='scaleX('+(h>0?scrollY/h:0)+')';var cur=-1;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<160)cur=i});as.forEach(function(a,i){a.classList.toggle('on',i===cur)})}
+addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
+/* GIS count sync */
+fetch('gis-analysis.html',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){var n=new DOMParser().parseFromString(t,'text/html').querySelectorAll('.fw-grid > .fw-card').length;if(n>0){document.getElementById('gisN').dataset.n=n;document.getElementById('gisBig').textContent=n+'+'}}).catch(function(){});
 
-/* visibility helper */
-function vis(e,cb){new IntersectionObserver(function(es){cb(es[0].isIntersecting)},{threshold:.25}).observe(e)}
-/* radar */
-(function(){var s=$('rsv'),L=[['Remote sensing',88,['Landsat','Google Earth Engine','MNDWI · NDVI · NDWI','Change detection','LULC mapping']],['GIS mapping',90,['ArcGIS Pro','ArcMap','QGIS','Cartography','Geodatabase management']],['Shoreline analysis',92,['DSAS','NSM · EPR · LRR · SCE','Erosion–accretion hotspots','Shoreline forecasting']],['Python & ML',84,['Python','Random Forest','XGBoost · LightGBM','LSTM · GRU · SVR','Google Colab']],['Statistics',72,['STATA','Spatial statistics','Correlation analysis','Model validation']],['Scientific writing',78,['Manuscript preparation','Publication figures','Technical reporting','Literature synthesis']]],cx=200,cy=190,R=120,n=L.length,dots=[],cur=0,user=false,v=false;
- function pt(i,r){var a=-Math.PI/2+i*2*Math.PI/n;return[cx+r*Math.cos(a),cy+r*Math.sin(a)]}
- [.25,.5,.75,1].forEach(function(k){el('polygon',{class:'ax',points:L.map(function(_,i){return pt(i,R*k).join(',')}).join(' ')},s)});
- L.forEach(function(l,i){var e=pt(i,R),t=pt(i,R+24);el('line',{class:'ax',x1:cx,y1:cy,x2:e[0],y2:e[1]},s);el('text',{class:'rl',x:t[0],y:t[1]+4},s).textContent=l[0]});
- el('polygon',{class:'rp',points:L.map(function(l,i){return pt(i,R*l[1]/100).join(',')}).join(' ')},s);
- L.forEach(function(l,i){var q=pt(i,R*l[1]/100),d=el('circle',{class:'rd',cx:q[0],cy:q[1],r:5,tabindex:0,role:'button','aria-label':l[0]+' '+l[1]+' percent'},s);dots.push(d);function go(){user=true;sel(i)}d.addEventListener('click',go);d.addEventListener('pointerenter',go);d.addEventListener('focus',go)});
- function sel(i){cur=i;dots.forEach(function(d,k){d.classList.toggle('on',k===i)});$('rdp').innerHTML='<b>'+L[i][0]+' · '+L[i][1]+'%</b><div class="ch">'+L[i][2].map(function(c,k){return'<span style="animation-delay:'+k*70+'ms">'+c+'</span>'}).join('')+'</div>'}
- sel(0);vis($('rd'),function(x){v=x});setInterval(function(){if(!user&&v&&!document.hidden)sel((cur+1)%n)},3600)})();
-/* terminal */
-var typed=false;
-function typeCode(){if(typed)return;typed=true;var pre=$('cd2'),L=[['from sklearn.ensemble import RandomForestRegressor','',1],['from sklearn.metrics import mean_squared_error','',1],['',''],['rf = RandomForestRegressor(n_estimators=500, random_state=42)',''],['rf.fit(X_train, y_train)','  # shoreline position (m)'],['rmse = mean_squared_error(y_test, rf.predict(X_test)) ** 0.5','  # validation'],['future = rf.predict(X_2026_2050)','  # 2026, 2030, 2040, 2050']],cur=document.createElement('span');cur.className='cur';
- if(RM){pre.textContent=L.map(function(l){return l[0]+l[1]}).join('\n');return}
- var li=0,ci=0,full=0,line,txt,com;
- function nl(){line=document.createElement('div');txt=document.createElement('span');com=document.createElement('span');com.className='cm';line.appendChild(txt);line.appendChild(com);line.appendChild(cur);pre.appendChild(line)}
- nl();(function t(){var l=L[li];if(!l)return;var all=l[0]+l[1];if(ci<all.length){if(ci<l[0].length)txt.textContent+=all[ci];else com.textContent+=all[ci];ci++;setTimeout(t,ci<l[0].length?18:10)}else{li++;ci=0;if(L[li]){nl();setTimeout(t,l[0]?260:60)}}})()}
-/* gis dynamic */
+/* ---- shoreline motion figure (endless auto loop) ---- */
 (function(){
-var svg=$('gsv'),YS=[];for(var i=0;i<=24;i++)YS.push(i*15);
-function g(y){return Math.sin(y/48+.8)}
-function base(y){return 300+30*Math.sin(y/55)+10*Math.sin(y/17)}
-function sx(y,t){return base(y)-t*46*g(y)}
-function pl(t){return YS.map(function(y,i){return(i?'L':'M')+sx(y,t).toFixed(1)+' '+y}).join('')}
-var land=pl(1)+'L0 360L0 0Z';$('gland').setAttribute('d',land);$('gland2').setAttribute('d',land);
-$('gcont').setAttribute('d',YS.map(function(y,i){return(i?'L':'M')+(sx(y,1)-40+8*Math.sin(y/20)).toFixed(1)+' '+y}).join(''));
-/* mode 0 */
-var m0=$('gm0');[[0,'#7f98a1',2.2,'1990'],[.5,'#1fb0bf',2.6,'2008'],[1,'#d98a2b',3.6,'2025']].forEach(function(c,k){el('path',{class:'dr',pathLength:1,style:'--d:'+k,d:pl(c[0]),fill:'none',stroke:c[1],'stroke-width':c[2],'stroke-linejoin':'round'},m0);var x=sx(300+k*0,c[0]);
- var tx=el('text',{x:sx(342,c[0])+8,y:344-k*0,'font-size':11,'font-weight':700,fill:c[1],'font-family':'Hanken Grotesk',class:'pop',style:'--d:'+(k*10)},m0);tx.textContent=c[3];tx.setAttribute('y',348-k*14);tx.setAttribute('x',sx(348-k*14,c[0])+8)});
-/* mode 1 */
-var m1=$('gm1'),rd=$('gread');
-for(var k=0;k<13;k++){var y=18+k*26,v=g(y),x0=sx(y,1),len=Math.abs(v)*62+6,er=v>0,x1=er?x0-len:x0+len,c=er?'#d6453d':'#1fb0bf';
- var ln=el('line',{class:'dr',pathLength:1,style:'--d:'+(k*.12),x1:x0,y1:y,x2:x1,y2:y,stroke:c,'stroke-width':8,'stroke-linecap':'round'},m1);
- el('circle',{cx:x0,cy:y,r:3.5,fill:'#fff',stroke:'#0b2533','stroke-width':1.5},m1);
- (function(ln,k,v){var f=function(){rd.textContent='Transect '+(k+1)+': '+(-v*34).toFixed(1)+' m/yr · '+(v>0?'erosion':'accretion')};ln.addEventListener('pointerenter',f);ln.addEventListener('click',f)})(ln,k,v)}
-/* mode 2 */
-var m2=$('gm2');
-function rv(s){return YS.filter(function(y){return y<=180}).map(function(y,i){var x=70+(sx(180,1)-70)*Math.pow(y/180,1.25)+24*Math.sin(y/21)*(1+s*.8)+16*s*Math.sin(y/30+1);return(i?'L':'M')+x.toFixed(1)+' '+y}).join('')}
-el('path',{d:rv(0),fill:'none',stroke:'#7f98a1','stroke-width':3,'stroke-dasharray':'3 5'},m2);
-el('path',{class:'dr',pathLength:1,style:'--d:0',d:rv(1),fill:'none',stroke:'#1fb0bf','stroke-width':7,'stroke-linecap':'round','stroke-linejoin':'round'},m2);
-el('path',{class:'flowl',d:rv(1),fill:'none',stroke:'#fff','stroke-width':2},m2);
-for(var q=0;q<30;q++){var yy=200+(q*37%140),xx=sx(yy,1)-12-((q*53)%46);el('circle',{class:'pop',style:'--d:'+q,cx:xx,cy:yy,r:3+q%3,fill:q%2?'#3f9a63':'#2f7d52'},m2)}
-[['Old channel','#6f8791',92,50],['Migrated channel','#0a7c99',150,120],['Mangrove fringe','#2f7d52',200,296]].forEach(function(l){el('text',{x:l[2]-70+(l[3]>200?170:40),y:l[3],'font-size':11,'font-weight':700,fill:l[1],'font-family':'Hanken Grotesk'},m2).textContent=l[0]});
-/* mode 3 */
-/* modes */
-var tabs=[].slice.call(document.querySelectorAll('.gtab')),G=[m0,m1,m2,$('gm3')],T=['Shoreline positions, 1990–2025','Erosion–accretion rate by transect','River channel and mangrove fringe','MNDWI water / land classification'],mode=-1,user=false,vs=false,scanOn=false;
-function set(i){mode=i;tabs.forEach(function(t,k){t.classList.toggle('on',k===i)});G.forEach(function(e){e.classList.remove('on')});$('gttl').textContent=T[i];rd.style.display=i===1?'':'none';rd.textContent='Hover a bar to read a transect';
- requestAnimationFrame(function(){requestAnimationFrame(function(){G[i].classList.add('on')})});scanOn=i===3;if(scanOn&&!RM)requestAnimationFrame(scan);if(i===3&&RM){$('gcr').setAttribute('width',520);$('gscan').setAttribute('x1',520)}}
-var st=0;function scan(t){if(!scanOn||!vs)return;if(!st)st=t;var p=((t-st)%6000)/6000,x=p<.5?p*2*520:(1-(p-.5)*2)*520;$('gcr').setAttribute('width',x.toFixed(1));$('gscan').setAttribute('x1',x.toFixed(1));$('gscan').setAttribute('x2',x.toFixed(1));requestAnimationFrame(scan)}
-tabs.forEach(function(t,i){t.addEventListener('click',function(){user=true;$('gx').classList.add('user');set(i)})});
-vis($('gx'),function(x){vs=x;if(x&&scanOn&&!RM){st=0;requestAnimationFrame(scan)}});
-setInterval(function(){if(!user&&vs&&!document.hidden)set((mode+1)%4)},6500);
-set(0)})();
-/* fieldwork pie */
+var sea=document.getElementById('sea'),shore=document.getElementById('shore'),gh=document.getElementById('gh'),tt=document.getElementById('tt'),yrEl=document.getElementById('yr'),eps=[].slice.call(document.querySelectorAll('#eps [data-y]')),svg=document.getElementById('mapf'),NS='http://www.w3.org/2000/svg';
+function base(y){return 150+22*Math.sin(y*.035)+10*Math.sin(y*.09+1)}
+function off(y,t){return t*130*(.72+.28*Math.sin(y*.06+1.3))}
+function path(t){var d='';for(var y=0;y<=360;y+=6)d+=(y?'L':'M')+(base(y)+off(y,t)).toFixed(1)+' '+y;return d}
+[2030,2040,2050].forEach(function(Y){var t=(Y-2026)/24,p=document.createElementNS(NS,'path');p.setAttribute('class','gl2');p.setAttribute('d',path(t));gh.appendChild(p);var x=document.createElementNS(NS,'text');x.setAttribute('x',(base(10)+off(10,t)+4).toFixed(1));x.setAttribute('y',34);x.style.fill='#8a6420';x.textContent=Y;gh.appendChild(x)});
+var ys=[],dots=[];for(var y=24;y<=336;y+=24)ys.push(y);
+ys.forEach(function(y){var l=document.createElementNS(NS,'line');l.setAttribute('class','tcl');l.setAttribute('x1',30);l.setAttribute('x2',440);l.setAttribute('y1',y);l.setAttribute('y2',y);tt.appendChild(l);var c=document.createElementNS(NS,'circle');c.setAttribute('class','td');c.setAttribute('r',4.2);c.setAttribute('cy',y);tt.appendChild(c);dots.push(c)});
+function draw(Y){var t=(Y-2026)/24,d=path(t);shore.setAttribute('d',d);sea.setAttribute('d',d+'L0 360L0 0Z');dots.forEach(function(c,i){c.setAttribute('cx',(base(ys[i])+off(ys[i],t)).toFixed(1))});yrEl.textContent=Math.round(Y);
+ var cur=2026;[2030,2040,2050].forEach(function(e){if(Y>=e-.05)cur=e});eps.forEach(function(b){b.classList.toggle('on',+b.dataset.y===cur)})}
+function ease(k){return k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2}
+if(RM){draw(2050);return}
+draw(2026);var vis=false,start=0;
+function loop(now){if(!vis)return;if(!start)start=now;var s=((now-start)/1000)%13,Y;if(s<9)Y=2026+24*ease(s/9);else if(s<10.8)Y=2050;else Y=2050-24*((s-10.8)/2.2);draw(Y);requestAnimationFrame(loop)}
+new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis){start=0;requestAnimationFrame(loop)}}).observe(svg);
+})();
+
+/* ---- GIS layer stack ---- */
 (function(){
-var F=[['1st year','Sitakunda, Chittagong','Sitakunda','Introductory geological fieldwork in the Chittagong coastal hills. Built the foundations of field geology: observation, data recording and identifying exposed sedimentary units.',['Compass-clinometer','Lithological units','Chittagong–Tripura Fold Belt'],'','https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=75','#0a7c99'],
-['2nd year · 8–13 Feb 2024 · 6 days','Kaptai, Rangamati','Kaptai','Six-day investigation of the Sitapahar Anticline. Measured strike, dip and bedding, documented folds, thrust and reverse-dextral faults, collected samples and plotted data on base maps.',['Asymmetrical anticline','Thrust faults','5 formations, Bhuban to Dupi Tila'],'https://doi.org/10.13140/RG.2.2.27373.29922','https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/IMG-20240316-WA0034.jpg','#1fb0bf'],
-['3rd year · 25–28 Feb 2025 · 4 days','Cox\u2019s Bazar','Cox\'s Bazar','Multidisciplinary study of the Inani Anticline and the coastal belt: structure, stratigraphy, sedimentology, geomorphology and hydrogeology, with rock, sand and groundwater sampling.',['NNW–SSE Inani Anticline','Tidal–fluvial deposits','Coastal aquifers'],'https://doi.org/10.13140/RG.2.2.26636.78729','https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/PXL_20250225_035819528%7E3.jpg','#d98a2b'],
-['4th year · 3 days','Jaintiapur, Sylhet','Jaintiapur','Systematic study of lithology, sedimentary structures and stratigraphy, interpreting depositional history under the Dauki Fault System and the Sylhet Trough.',['Sylhet Limestone','Dauki Fault','Marine to fluvial change'],'https://doi.org/10.13140/RG.2.2.15374.73286','https://raw.githubusercontent.com/anindo46/portfolio/refs/heads/main/PXL_20251204_060619226.jpg','#065c73']];
-var svg=$('psv'),R=178,C=200,sl=[],cur=0,user=false,v=false,ds=[].slice.call(document.querySelectorAll('#fd i'));
-function P(a,r){var t=a*Math.PI/180;return[(C+r*Math.cos(t)).toFixed(1),(C+r*Math.sin(t)).toFixed(1)]}
-var h='<defs>';F.forEach(function(f,i){var a0=-90+i*90+1.2,a1=-90+(i+1)*90-1.2,p0=P(a0,R),p1=P(a1,R);f.d='M200 200L'+p0.join(' ')+'A'+R+' '+R+' 0 0 1 '+p1.join(' ')+'Z';h+='<clipPath id="pc'+i+'"><path d="'+f.d+'"/></clipPath>'});
-h+='</defs>';
-F.forEach(function(f,i){var qx=(i===0||i===1)?200:20,qy=(i===1||i===2)?200:20,m=-90+i*90+45,tp=P(m,112);
- h+='<g class="sl" tabindex="0" role="button" aria-label="'+f[0].split(' · ')[0]+', '+f[1]+'" style="--tx:0px;--ty:0px"><g class="si" style="--k:'+i+'"><path d="'+f.d+'" fill="'+f[7]+'"/><image href="'+f[6]+'" x="'+qx+'" y="'+qy+'" width="180" height="180" preserveAspectRatio="xMidYMid slice" clip-path="url(#pc'+i+')"/><path class="ov" d="'+f.d+'"/><path class="ed" d="'+f.d+'"/><text x="'+tp[0]+'" y="'+tp[1]+'"><tspan class="t1" x="'+tp[0]+'">'+f[0].split(' · ')[0]+'</tspan><tspan class="t2" x="'+tp[0]+'" dy="17">'+f[2]+'</tspan></text></g></g>'});
-h+='<circle class="hubc" cx="200" cy="200" r="44"/><circle class="hubr" cx="200" cy="200" r="52"/><text class="hn" x="200" y="205">4</text><text class="hs" x="200" y="222">EXPEDITIONS</text>';
-svg.innerHTML=h;sl=[].slice.call(svg.querySelectorAll('.sl'));
-function sel(i){cur=i;
- sl.forEach(function(g,k){var on=k===i,mm=(-90+k*90+45)*Math.PI/180;g.classList.toggle('on',on);g.style.setProperty('--tx',on?(Math.cos(mm)*16).toFixed(1)+'px':'0px');g.style.setProperty('--ty',on?(Math.sin(mm)*16).toFixed(1)+'px':'0px')});
- var f=F[i];$('pdt').innerHTML='<div><span class="bdg">'+f[0]+'</span><h3>'+f[1]+'</h3><p>'+f[3]+'</p><div class="ch">'+f[4].map(function(c){return'<span>'+c+'</span>'}).join('')+'</div>'+(f[5]?'<a class="btn p" href="'+f[5]+'" target="_blank" rel="noopener">Read the field report</a>':'')+'</div>';
- ds.forEach(function(d,k){d.classList.remove('on');if(k===i){void d.offsetWidth;d.classList.add('on')}})}
-sl.forEach(function(g,i){function go(){user=true;$('fpc').classList.add('user');if(i!==cur)sel(i)}g.addEventListener('click',go);g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
-sel(0);vis($('fpc'),function(x){v=x});setInterval(function(){if(!user&&v&&!document.hidden)sel((cur+1)%4)},6000)})();
-/* zoom dialogs + top */
-document.querySelectorAll('[data-zoom]').forEach(function(b){b.addEventListener('click',function(){$('zi').innerHTML=b.dataset.zoom.split('|').map(function(u){return'<img src="'+u+'" alt="Document preview">'}).join('');$('zm').showModal()})});
-$('zm').addEventListener('click',function(e){if(e.target===this)this.close()});
-var bt=$('bt');bt.onclick=function(){scrollTo({top:0,behavior:RM?'auto':'smooth'})};
-addEventListener('scroll',function(){bt.classList.toggle('show',scrollY>900)},{passive:true});
-$('cb').onclick=function(){$('cd').showModal()};
-$('cp2').onclick=function(){var b=this;(navigator.clipboard?navigator.clipboard.writeText($('ap').textContent):Promise.reject()).catch(function(){}).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)})};
-</script></body></html>
+var svg=document.getElementById('gstk'),rd=document.getElementById('gread');
+function R(s){return function(){s|=0;s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+var L=[
+ {n:'Spatial visualization',d:'hotspots and map outputs',r:180,s:78,c:function(){var r=R(7),s='<rect x="-92" y="-92" width="184" height="184" fill="#0c2f40"/>';for(var i=-92;i<=92;i+=23)s+='<path d="M'+i+' -92V92M-92 '+i+'H92" stroke="#fff" stroke-opacity=".14" stroke-width=".6"/>';for(var k=0;k<9;k++){var x=-70+r()*140,y=-70+r()*140,q=10+r()*18;s+='<circle class="hp" style="--k:'+k+'" cx="'+x.toFixed(0)+'" cy="'+y.toFixed(0)+'" r="'+q.toFixed(0)+'" fill="url(#heat)"/><circle cx="'+x.toFixed(0)+'" cy="'+y.toFixed(0)+'" r="2" fill="#fff"/>'}return s}},
+ {n:'Flood hazard mapping',d:'graded hazard zones across the floodplain',r:184,s:148,c:function(){var s='<rect x="-92" y="-92" width="184" height="184" fill="#e8f1f2"/><g class="fdr">';for(var i=0;i<10;i++)for(var j=0;j<10;j++){var x=-92+i*18.4,y=-92+j*18.4,c=14*Math.sin((y+92)/26),a=Math.max(0,1-Math.abs((x+9)-c)/62);if(a>.06)s+='<rect x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="18.4" height="18.4" fill="#1d6fa5" fill-opacity="'+(a*.92).toFixed(2)+'" stroke="#fff" stroke-opacity=".35" stroke-width=".4"/>'}return s+'</g>'}},
+ {n:'Watershed analysis',d:'drainage network and basin boundary',r:188,s:218,c:function(){return'<rect x="-92" y="-92" width="184" height="184" fill="#cfe8ea"/><path d="M-88 -58L-40 -88L40 -88L88 -50L84 60L40 88L-50 84L-88 40Z" fill="#b8dde0" stroke="#b6893c" stroke-width="1.6" stroke-dasharray="5 4"/>'+['M-4 88C6 50-10 20 2 -10S-6 -60 4 -88','M2 -10C-30 -20-50 -40-70 -52','M2 -10C30 -25 55 -35 80 -54','M-6 40C-35 35-60 50-84 40','M-4 56C30 50 55 60 84 52','M-2 12C-25 17-45 7-80 14'].map(function(d,i){return'<path class="fl2" d="'+d+'" stroke="#0f6f86" stroke-width="'+(i?1.8:3.2)+'" style="animation-delay:'+(i*.2)+'s"/>'}).join('')+'<circle cx="-4" cy="88" r="3.5" fill="#b6893c"/>'}},
+ {n:'Terrain & DEM',d:'elevation and contour lines',r:192,s:288,c:function(){var s='<rect x="-92" y="-92" width="184" height="184" fill="url(#dem)"/>';for(var i=0;i<9;i++)s+='<ellipse class="ct2" pathLength="1" style="--k:'+i+';stroke-width:'+(i%3?.9:1.7)+'" cx="-8" cy="6" rx="'+(10+i*10)+'" ry="'+(7+i*8.4)+'" transform="rotate(-20 -8 6)"/>';return s}},
+ {n:'Land-use analysis',d:'classified land cover',r:196,s:358,c:function(){var r=R(3),pal=['#8fbf8a','#d9c27a','#a9c1cf','#6f9fb0','#c9a07a','#5f8f6b'],s='';for(var i=0;i<8;i++)for(var j=0;j<8;j++){var k=(Math.floor(i/2)+Math.floor(j/3)*2+(r()>.74?1:0))%6;s+='<rect x="'+(-92+i*23)+'" y="'+(-92+j*23)+'" width="23" height="23" fill="'+pal[k]+'" stroke="#fff" stroke-opacity=".5" stroke-width=".6"/>'}return s}}
+];
+var h='<defs><linearGradient id="dem" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6aa56f"/><stop offset=".55" stop-color="#d9c27a"/><stop offset="1" stop-color="#efe6d2"/></linearGradient><radialGradient id="heat"><stop offset="0" stop-color="#d6ae66" stop-opacity=".95"/><stop offset=".6" stop-color="#d6ae66" stop-opacity=".35"/><stop offset="1" stop-color="#d6ae66" stop-opacity="0"/></radialGradient></defs>';
+h+='<line class="gd" x1="35" y1="78" x2="35" y2="358"/><line class="gd" x1="295" y1="78" x2="295" y2="358"/>';
+var order=[4,3,2,1,0];
+order.forEach(function(i){var l=L[i];h+='<g class="lyr" data-i="'+i+'" style="--r:'+l.r+';--s:'+l.s+';--k:'+(4-i)+'" tabindex="0"><polygon class="th2" points="0,-65 130,0 0,65 -130,0" transform="translate(0,9)"/><g transform="scale(1,.5) rotate(45)">'+l.c()+'</g><polygon class="ol" points="0,-65 130,0 0,65 -130,0"/></g>'});
+L.forEach(function(l,i){h+='<g class="lb" data-i="'+i+'" style="--k:'+i+'"><line x1="298" y1="'+l.s+'" x2="320" y2="'+l.s+'"/><text x="326" y="'+(l.s+4)+'">'+l.n.replace('&','&amp;')+'</text></g>'});
+svg.innerHTML=h;
+var ly=[].slice.call(svg.querySelectorAll('.lyr')),lb=[].slice.call(svg.querySelectorAll('.lb'));
+function on(i){ly.forEach(function(g){g.classList.toggle('on',+g.dataset.i===i)});lb.forEach(function(g){g.classList.toggle('on',+g.dataset.i===i)});rd.innerHTML=i<0?'Hover a layer or label to inspect it.':'<b>'+L[i].n.replace('&','&amp;')+'</b> — '+L[i].d}
+ly.concat(lb).forEach(function(g){var i=+g.dataset.i;g.addEventListener('pointerenter',function(){on(i)});g.addEventListener('focus',function(){on(i)});g.addEventListener('click',function(){on(i)})});
+svg.addEventListener('pointerleave',function(){on(-1)});
+})();
+
+/* ---- skills constellation ---- */
+function autoplay(root,sel,n){var i=0,user=false,vis=false;new IntersectionObserver(function(es){vis=es[0].isIntersecting}).observe(root);
+ if(!RM)setInterval(function(){if(user||!vis||document.hidden||root.matches(':hover'))return;i=(i+1)%n;sel(i)},5200);
+ return{stop:function(){user=true}}}
+(function(){
+var svg=document.getElementById('cst'),pn=[].slice.call(document.querySelectorAll('#skp .pnx')),P=[[240,78],[402,225],[240,372],[78,225]],h='',NS;
+h+=P.map(function(p){return'<line class="lk" x1="240" y1="225" x2="'+p[0]+'" y2="'+p[1]+'"/>'}).join('');
+h+='<circle class="hb" cx="240" cy="225" r="44"/><text class="hbt" x="240" y="223">Research</text><text class="hbs" x="240" y="238">toolkit</text>';
+pn.forEach(function(p,i){var cx=P[i][0],cy=P[i][1],c=p.dataset.c,caps=p.querySelectorAll('.cp li'),tools=p.querySelectorAll('.tk span'),s='';
+ for(var k=0;k<caps.length;k++){var a=k*Math.PI*2/caps.length-Math.PI/2;s+='<circle class="sat" data-t="c" data-k="'+k+'" cx="'+(cx+76*Math.cos(a)).toFixed(1)+'" cy="'+(cy+76*Math.sin(a)).toFixed(1)+'" r="6" fill="#35a7ad"><title>'+caps[k].textContent+'</title></circle>'}
+ for(var j=0;j<tools.length;j++){var b=j*Math.PI*2/tools.length+.5;s+='<circle class="sat" data-t="t" data-k="'+j+'" cx="'+(cx+65*Math.cos(b)).toFixed(1)+'" cy="'+(cy+65*Math.sin(b)).toFixed(1)+'" r="5" fill="#d6ae66"><title>'+tools[j].textContent+'</title></circle>'}
+ h+='<g class="dm" data-i="'+i+'" tabindex="0" role="button" aria-label="'+p.querySelector('h3').textContent+'"><circle class="halo" cx="'+cx+'" cy="'+cy+'" r="56" stroke="'+c+'"/><circle class="nd2" cx="'+cx+'" cy="'+cy+'" r="54" fill="'+c+'"/><text class="gi" x="'+cx+'" y="'+(cy-10)+'">'+p.dataset.ic+'</text><text class="l1" x="'+cx+'" y="'+(cy+8)+'">'+p.dataset.l1+'</text><text class="l2" x="'+cx+'" y="'+(cy+21)+'">'+p.dataset.l2+'</text><g class="orb" style="transform-origin:'+cx+'px '+cy+'px">'+s+'</g></g>'});
+svg.innerHTML=h;
+var dm=[].slice.call(svg.querySelectorAll('.dm'));
+function sel(i){dm.forEach(function(d,k){d.classList.toggle('on',k===i)});pn.forEach(function(p,k){p.classList.toggle('on',k===i)})}
+var ap=autoplay(document.getElementById('skc'),sel,4);
+dm.forEach(function(d,i){function go(){ap.stop();sel(i)}d.addEventListener('pointerenter',go);d.addEventListener('click',go);d.addEventListener('focus',go);
+ d.querySelectorAll('.sat').forEach(function(s){s.addEventListener('pointerenter',function(){var p=pn[i],rb=p.querySelector('.rdb'),t=s.dataset.t==='c'?p.querySelectorAll('.cp li'):p.querySelectorAll('.tk span'),k=+s.dataset.k;
+  p.querySelectorAll('.hl').forEach(function(e){e.classList.remove('hl')});t[k].classList.add('hl');rb.textContent='▸ '+(s.dataset.t==='c'?'capability '+(k+1)+': ':'tool: ')+t[k].textContent});
+  s.addEventListener('pointerleave',function(){var p=pn[i];p.querySelectorAll('.hl').forEach(function(e){e.classList.remove('hl')});p.querySelector('.rdb').textContent='▸ hover a dot to inspect'})})});
+sel(0)})();
+
+/* ---- stratigraphic log (fieldwork) ---- */
+(function(){
+var root=document.getElementById('fwc'),svg=document.getElementById('strat'),pn=[].slice.call(document.querySelectorAll('#fwp .pn')),n=pn.length,X0=58,X1=306,Y0=22,H=100;
+var P={ss:['#ead9a6','<circle cx="2" cy="2" r="1" fill="#a58a3c"/><circle cx="6.5" cy="6" r=".8" fill="#a58a3c"/>',9,9],sh:['#c6d0d5','<path d="M0 3H12" stroke="#6f8290" stroke-width=".8"/>',12,6],si:['#dccaa2','<path d="M1 3h5M8 8h5" stroke="#9a7c47" stroke-width="1"/><circle cx="10" cy="3" r=".8" fill="#9a7c47"/>',14,10],ls:['#e3ebe0','<path d="M0 5H20M0 10H20M5 0V5M15 5V10" stroke="#8aa08c" stroke-width=".7" fill="none"/>',20,10]};
+function wv(b,x){return(b===0||b===n)?0:4*Math.sin(x*.07+b*1.9)}
+function edge(b){var y=Y0+H*(n-b),a=[];for(var x=X0;x<=X1;x+=8)a.push([x,y+wv(b,x)]);return a}
+function pts(a){return a.map(function(q){return q[0].toFixed(1)+','+q[1].toFixed(1)}).join(' ')}
+var h='<defs>';Object.keys(P).forEach(function(k){h+='<pattern id="p-'+k+'" width="'+P[k][2]+'" height="'+P[k][3]+'" patternUnits="userSpaceOnUse">'+P[k][1]+'</pattern>'});h+='</defs>';
+h+='<line x1="48" y1="'+Y0+'" x2="48" y2="'+(Y0+H*n)+'" stroke="#3b4f5b" stroke-width="1.2"/>';
+for(var y=Y0;y<=Y0+H*n;y+=10)h+='<line x1="'+(y%50===(Y0%50)?36:42)+'" y1="'+y+'" x2="48" y2="'+y+'" stroke="#3b4f5b" stroke-width=".8"/>';
+pn.forEach(function(p,i){var top=edge(i+1),bot=edge(i).slice().reverse(),poly=pts(top.concat(bot)),pt=P[p.dataset.p],cy=Y0+H*(n-i)-H/2;
+ h+='<g class="bnd" data-i="'+i+'" tabindex="0" role="button" aria-label="'+p.dataset.a+' '+p.dataset.b+'" style="--k:'+i+'"><polygon points="'+poly+'" fill="'+pt[0]+'"/><polygon points="'+poly+'" fill="url(#p-'+p.dataset.p+')"/><polygon class="ol" points="'+poly+'"/><rect x="'+(X0+14)+'" y="'+(cy-19)+'" width="158" height="38" rx="9" fill="#fffdf9" fill-opacity=".92" stroke="#ded8ca"/><text x="'+(X0+26)+'" y="'+(cy-3)+'" class="b1">'+p.dataset.a+'</text><text x="'+(X0+26)+'" y="'+(cy+13)+'" class="b2">'+p.dataset.b+'</text></g>'});
+h+='<text x="52" y="'+(Y0+H*n+16)+'" class="b3">relative position only · patterns indicative</text>';
+svg.innerHTML=h;
+var bd=[].slice.call(svg.querySelectorAll('.bnd'));
+function sel(i){bd.forEach(function(b,k){b.classList.toggle('on',k===i)});pn.forEach(function(p,k){p.classList.toggle('on',k===i)})}
+var ap=autoplay(root,sel,n);
+bd.forEach(function(b,i){function go(){ap.stop();sel(i)}b.addEventListener('pointerenter',go);b.addEventListener('click',go);b.addEventListener('focus',go)});sel(0)})();
+
+/* ---- training specimen dishes ---- */
+(function(){
+var root=document.getElementById('trc'),pn=[].slice.call(root.querySelectorAll('.pn')),box=document.getElementById('dsh'),h='';
+pn.forEach(function(p,i){h+='<button class="dish" type="button" style="--c:'+p.style.getPropertyValue('--c').trim()+';--g1:'+p.dataset.f+';--g2:'+p.dataset.f2+';--k:'+i+'" aria-label="'+p.querySelector('h3').textContent+'"><span class="dw"><svg viewBox="0 0 100 100"><circle class="bgc" cx="50" cy="50" r="42"/><circle class="orb2" cx="50" cy="50" r="47"/><circle class="rg" cx="50" cy="50" r="42" pathLength="1"/></svg><span class="di"><i class="'+p.querySelector('.ic i').className+'"></i></span></span><b>'+p.dataset.m+'</b><small>'+p.dataset.a+'</small></button>'});
+box.innerHTML=h;var ds=[].slice.call(box.querySelectorAll('.dish'));
+function sel(i){ds.forEach(function(d,k){d.classList.toggle('on',k===i)});pn.forEach(function(p,k){p.classList.toggle('on',k===i)})}
+var ap=autoplay(root,sel,pn.length);
+ds.forEach(function(d,i){function go(){ap.stop();sel(i)}d.addEventListener('pointerenter',go);d.addEventListener('click',go);d.addEventListener('focus',go)});sel(0)})();
+
+/* ---- hero research motifs: scatter + regression, seismic trace ---- */
+(function(){
+var sc=document.getElementById('sct'),h='<path class="ax" d="M30 230H382M30 230V18"/>';
+for(var i=0;i<36;i++){var x=42+i*9.4,y=214-i*4.9+14*Math.sin(i*1.7)+9*Math.sin(i*.6);h+='<circle style="--k:'+i+'" cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="3.2"/>'}
+sc.innerHTML=h+'<path class="rg2" pathLength="1" d="M40 212L376 52"/>';
+var sv=document.getElementById('seis'),d='',amp=[[180,16],[420,24],[700,12],[950,20]];
+for(var k=0;k<2;k++)for(var x=0;x<=1200;x+=5){var y=22+2.4*Math.sin(x*.21)+1.6*Math.sin(x*.53);amp.forEach(function(a){var u=x-a[0];y+=a[1]*Math.exp(-(u*u)/900)*Math.sin(u*.5)});d+=(x||k?'L':'M')+(x+k*1200)+' '+y.toFixed(1)}
+sv.innerHTML='<path d="'+d+'"/>'})();
+
+/* ---- globe (contact) ---- */
+(function(){
+var NS='http://www.w3.org/2000/svg',pars=document.getElementById('pars'),mers=document.getElementById('mers'),svg=document.getElementById('glb'),ms=[];
+[-60,-30,0,30,60].forEach(function(la){var r=150*Math.cos(la*Math.PI/180),e=document.createElementNS(NS,'ellipse');e.setAttribute('class','par');e.setAttribute('cx',180);e.setAttribute('cy',(180-150*Math.sin(la*Math.PI/180)*.94).toFixed(1));e.setAttribute('rx',r.toFixed(1));e.setAttribute('ry',(r*.28).toFixed(1));pars.appendChild(e)});
+for(var k=0;k<8;k++){var e=document.createElementNS(NS,'ellipse');e.setAttribute('class','mer');e.setAttribute('cx',180);e.setAttribute('cy',180);e.setAttribute('ry',150);e.setAttribute('rx',150*Math.abs(Math.sin(k*Math.PI/8)));mers.appendChild(e);ms.push(e)}
+if(RM)return;var vis=false,last=0;
+new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis)requestAnimationFrame(f)}).observe(svg);
+function f(t){if(!vis)return;if(t-last>40){last=t;var ph=t/7000;ms.forEach(function(m,k){m.setAttribute('rx',(150*Math.abs(Math.sin(ph+k*Math.PI/8))).toFixed(1))})}requestAnimationFrame(f)}
+})();
+
+/* ---- light hover effects (no custom cursor) ---- */
+(function(){
+if(!matchMedia('(hover:hover) and (pointer:fine)').matches||RM)return;
+var hero=document.querySelector('.hero'),spot=document.getElementById('spot'),mx=0,my=0,inHero=false,tEl=null,run=false;
+function frame(){run=false;
+ if(inHero){var r=hero.getBoundingClientRect();spot.style.transform='translate3d('+(mx-r.left)+'px,'+(my-r.top)+'px,0)'}
+ if(tEl){var b=tEl.getBoundingClientRect(),px=(mx-b.left)/b.width,py=(my-b.top)/b.height;tEl.style.transform='perspective(900px) rotateX('+((.5-py)*4).toFixed(2)+'deg) rotateY('+((px-.5)*5).toFixed(2)+'deg) translateY(-3px)'}
+ if(tEl||inHero)kick()}
+function kick(){if(!run){run=true;requestAnimationFrame(frame)}}
+addEventListener('pointermove',function(e){mx=e.clientX;my=e.clientY;kick()},{passive:true});
+document.documentElement.addEventListener('pointerleave',function(){if(tEl){tEl.style.transform='';tEl=null}inHero=false;hero.classList.remove('hov')});
+document.addEventListener('pointerover',function(e){var t=e.target,c=t.closest('.tilt');if(c!==tEl){if(tEl)tEl.style.transform='';tEl=c}
+ var h=!!t.closest('.hero');if(h!==inHero){inHero=h;hero.classList.toggle('hov',h)}kick()});
+})();
+</script>
+</body>
+</html>
